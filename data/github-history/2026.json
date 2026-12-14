@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-13T14:25:53.421Z",
+    "generatedAt": "2026-12-14T15:37:15.252Z",
     "cadence": "daily",
     "retention": "permanent",
     "note": "Daily snapshots are retained permanently from the date IndieBase CN starts observing a repository; historical GitHub Star data is not backfilled and missing dates are not interpolated.",
@@ -614,6 +614,14 @@
         "pushedAt": "2026-12-12T02:56:56Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 120,
+        "forks": 22,
+        "pushedAt": "2026-12-14T11:02:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "0x676e67/vproxy": [
@@ -1219,6 +1227,14 @@
       {
         "date": "2026-12-13",
         "stars": 429,
+        "forks": 75,
+        "pushedAt": "2026-11-07T12:51:47Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 431,
         "forks": 75,
         "pushedAt": "2026-11-07T12:51:47Z",
         "archived": false,
@@ -1832,6 +1848,14 @@
         "pushedAt": "2026-12-02T10:50:58Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 610,
+        "forks": 32,
+        "pushedAt": "2026-12-02T10:50:58Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "1c7/chinese-independent-developer": [
@@ -2441,6 +2465,14 @@
         "pushedAt": "2026-12-13T13:04:06Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 62715,
+        "forks": 5716,
+        "pushedAt": "2026-12-14T13:32:50Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "619dev/astrbot_plugin_paperphoneplus": [
@@ -3045,6 +3077,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 2,
+        "pushedAt": "2026-04-13T09:31:58Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 2,
         "pushedAt": "2026-04-13T09:31:58Z",
@@ -3659,6 +3699,14 @@
         "pushedAt": "2026-12-02T05:55:24Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-02T05:55:24Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "619dev/global-disaster-monitor": [
@@ -4263,6 +4311,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-01-16T19:15:46Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-01-16T19:15:46Z",
@@ -4877,6 +4933,14 @@
         "pushedAt": "2025-07-15T23:32:05Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2025-07-15T23:32:05Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "619dev/minghe": [
@@ -5481,6 +5545,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 82,
+        "forks": 8,
+        "pushedAt": "2026-11-11T02:22:13Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 82,
         "forks": 8,
         "pushedAt": "2026-11-11T02:22:13Z",
@@ -6095,6 +6167,14 @@
         "pushedAt": "2026-07-09T02:22:56Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 76,
+        "forks": 21,
+        "pushedAt": "2026-07-09T02:22:56Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "619dev/weixin_e2ee_crypt": [
@@ -6699,6 +6779,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 19,
+        "forks": 4,
+        "pushedAt": "2025-11-06T21:40:15Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 19,
         "forks": 4,
         "pushedAt": "2025-11-06T21:40:15Z",
@@ -7313,6 +7401,14 @@
         "pushedAt": "2026-07-14T21:11:39Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 23,
+        "forks": 7,
+        "pushedAt": "2026-07-14T21:11:39Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "625781186/gitpyman": [
@@ -7917,6 +8013,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2019-08-07T03:33:32Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 0,
         "pushedAt": "2019-08-07T03:33:32Z",
@@ -8531,6 +8635,14 @@
         "pushedAt": "2026-12-13T07:01:11Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 48049,
+        "forks": 5723,
+        "pushedAt": "2026-12-14T06:49:50Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "activecampaign/postmark-templates": [
@@ -9135,6 +9247,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3192,
+        "forks": 1062,
+        "pushedAt": "2023-04-02T06:24:38Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3192,
         "forks": 1062,
         "pushedAt": "2023-04-02T06:24:38Z",
@@ -9749,6 +9869,14 @@
         "pushedAt": "2026-07-23T12:56:04Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-07-23T12:56:04Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "afetmin/agentpager": [
@@ -10353,6 +10481,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 77,
+        "forks": 15,
+        "pushedAt": "2026-12-13T09:36:51Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 77,
         "forks": 15,
         "pushedAt": "2026-12-13T09:36:51Z",
@@ -11224,6 +11360,14 @@
         "pushedAt": "2026-12-13T03:18:47Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-12-13T20:21:54Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "albert-weasker/niubi_guard": [
@@ -11833,6 +11977,14 @@
         "pushedAt": "2026-08-27T11:54:15Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1284,
+        "forks": 150,
+        "pushedAt": "2026-08-27T11:54:15Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "albuer/iblockly": [
@@ -12437,6 +12589,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 12,
+        "forks": 0,
+        "pushedAt": "2019-11-21T13:53:05Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 12,
         "forks": 0,
         "pushedAt": "2019-11-21T13:53:05Z",
@@ -13051,6 +13211,14 @@
         "pushedAt": "2021-08-01T15:18:13Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 37,
+        "forks": 9,
+        "pushedAt": "2021-08-01T15:18:13Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "alyssaxuu/screenity": [
@@ -13660,6 +13828,14 @@
         "pushedAt": "2026-11-25T16:44:28Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 19057,
+        "forks": 1563,
+        "pushedAt": "2026-11-25T16:44:28Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "antfu-collective/vitesse-webext": [
@@ -14264,6 +14440,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3374,
+        "forks": 249,
+        "pushedAt": "2026-03-03T12:41:03Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3374,
         "forks": 249,
         "pushedAt": "2026-03-03T12:41:03Z",
@@ -14878,6 +15062,14 @@
         "pushedAt": "2026-12-13T14:22:54Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 58908,
+        "forks": 5964,
+        "pushedAt": "2026-12-14T15:34:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "aprdeci/bili-music": [
@@ -15483,6 +15675,14 @@
       {
         "date": "2026-12-13",
         "stars": 570,
+        "forks": 42,
+        "pushedAt": "2026-12-13T04:59:19Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 572,
         "forks": 42,
         "pushedAt": "2026-12-13T04:59:19Z",
         "archived": false,
@@ -16096,6 +16296,14 @@
         "pushedAt": "2026-12-13T14:19:46Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 402,
+        "forks": 74,
+        "pushedAt": "2026-12-14T12:48:49Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "aquanlerou/wehalo": [
@@ -16700,6 +16908,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2086,
+        "forks": 366,
+        "pushedAt": "2023-08-16T01:54:58Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2086,
         "forks": 366,
         "pushedAt": "2023-08-16T01:54:58Z",
@@ -17314,6 +17530,14 @@
         "pushedAt": "2026-12-12T14:46:03Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 174,
+        "forks": 16,
+        "pushedAt": "2026-12-12T14:46:03Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ask-tao/image-splitter": [
@@ -17918,6 +18142,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 131,
+        "forks": 35,
+        "pushedAt": "2025-08-25T03:46:56Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 131,
         "forks": 35,
         "pushedAt": "2025-08-25T03:46:56Z",
@@ -18532,6 +18764,14 @@
         "pushedAt": "2024-03-01T03:24:55Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2024-03-01T03:24:55Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "awesome-iwb/awesome-iwb": [
@@ -19136,6 +19376,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 567,
+        "forks": 38,
+        "pushedAt": "2026-06-07T03:13:07Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 567,
         "forks": 38,
         "pushedAt": "2026-06-07T03:13:07Z",
@@ -19750,6 +19998,14 @@
         "pushedAt": "2026-12-12T23:36:06Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7732,
+        "forks": 426,
+        "pushedAt": "2026-12-14T15:17:40Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "b-yp/onin": [
@@ -20359,6 +20615,14 @@
         "pushedAt": "2026-12-08T02:23:17Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 56,
+        "forks": 11,
+        "pushedAt": "2026-12-13T15:13:54Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "baigaoa/ink-cartridge": [
@@ -20963,6 +21227,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 8,
+        "forks": 0,
+        "pushedAt": "2026-12-05T15:19:46Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 8,
         "forks": 0,
         "pushedAt": "2026-12-05T15:19:46Z",
@@ -21577,6 +21849,14 @@
         "pushedAt": "2026-09-20T13:51:56Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7887,
+        "forks": 166,
+        "pushedAt": "2026-09-20T13:51:56Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "beavailable/apt.sh": [
@@ -22181,6 +22461,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 7,
+        "forks": 1,
+        "pushedAt": "2025-12-07T00:08:54Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 7,
         "forks": 1,
         "pushedAt": "2025-12-07T00:08:54Z",
@@ -22795,6 +23083,14 @@
         "pushedAt": "2026-05-21T07:51:19Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 50,
+        "forks": 3,
+        "pushedAt": "2026-05-21T07:51:19Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "besscroft/picimpact": [
@@ -23401,6 +23697,14 @@
         "date": "2026-12-13",
         "stars": 1321,
         "forks": 211,
+        "pushedAt": "2026-12-13T11:50:57Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1320,
+        "forks": 210,
         "pushedAt": "2026-12-13T11:50:57Z",
         "archived": false,
         "activity": "active-30"
@@ -24246,6 +24550,14 @@
         "pushedAt": "2026-12-13T14:13:31Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 11446,
+        "forks": 681,
+        "pushedAt": "2026-12-13T14:35:20Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "blocklang/blocklang-installer": [
@@ -24850,6 +25162,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 19,
+        "forks": 2,
+        "pushedAt": "2023-12-15T11:36:05Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 19,
         "forks": 2,
         "pushedAt": "2023-12-15T11:36:05Z",
@@ -25464,6 +25784,14 @@
         "pushedAt": "2026-12-12T12:17:08Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 224,
+        "forks": 23,
+        "pushedAt": "2026-12-12T12:17:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "brancogao/redirect-checker": [
@@ -26068,6 +26396,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-02-17T23:58:00Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-02-17T23:58:00Z",
@@ -26682,6 +27018,14 @@
         "pushedAt": "2026-02-18T16:53:51Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 15,
+        "forks": 6,
+        "pushedAt": "2026-02-18T16:53:51Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "buuing/lucky-canvas": [
@@ -27291,6 +27635,14 @@
         "pushedAt": "2026-07-30T07:38:48Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8775,
+        "forks": 1035,
+        "pushedAt": "2026-07-30T07:38:48Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "callmeming/xiaoyuzhou-podcast-assistant": [
@@ -27895,6 +28247,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-12-10T11:42:13Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 0,
         "pushedAt": "2026-12-10T11:42:13Z",
@@ -28509,6 +28869,14 @@
         "pushedAt": "2026-12-11T08:00:58Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7,
+        "forks": 3,
+        "pushedAt": "2026-12-11T08:00:58Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "caomeiyouren/caomei-auth": [
@@ -29113,6 +29481,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 223,
+        "forks": 17,
+        "pushedAt": "2026-12-13T07:14:59Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 223,
         "forks": 17,
         "pushedAt": "2026-12-13T07:14:59Z",
@@ -29727,6 +30103,14 @@
         "pushedAt": "2026-12-13T06:14:03Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 13,
+        "forks": 0,
+        "pushedAt": "2026-12-14T13:14:24Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "caomeiyouren/rss-impact-server": [
@@ -30334,6 +30718,14 @@
         "stars": 195,
         "forks": 11,
         "pushedAt": "2026-12-05T12:18:38Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 195,
+        "forks": 11,
+        "pushedAt": "2026-12-14T13:14:07Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -30945,6 +31337,14 @@
         "pushedAt": "2026-12-12T04:15:10Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 9461,
+        "forks": 838,
+        "pushedAt": "2026-12-14T04:45:56Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "caronc/apprise": [
@@ -31554,6 +31954,14 @@
         "pushedAt": "2026-12-12T12:08:45Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 18067,
+        "forks": 731,
+        "pushedAt": "2026-12-14T00:10:03Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "catdad/canvas-confetti": [
@@ -32159,6 +32567,14 @@
       {
         "date": "2026-12-13",
         "stars": 12887,
+        "forks": 475,
+        "pushedAt": "2025-10-25T05:17:21Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 12880,
         "forks": 475,
         "pushedAt": "2025-10-25T05:17:21Z",
         "archived": false,
@@ -32772,6 +33188,14 @@
         "pushedAt": "2026-12-13T11:51:39Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7338,
+        "forks": 5493,
+        "pushedAt": "2026-12-14T11:20:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "changwu/cvparser": [
@@ -33376,6 +33800,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 16,
+        "forks": 1,
+        "pushedAt": "2023-04-11T15:36:44Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 16,
         "forks": 1,
         "pushedAt": "2023-04-11T15:36:44Z",
@@ -33990,6 +34422,14 @@
         "pushedAt": "2026-12-09T08:42:55Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2026,
+        "forks": 277,
+        "pushedAt": "2026-12-09T08:42:55Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "charsdavy/imagehosting": [
@@ -34594,6 +35034,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 18,
+        "forks": 4,
+        "pushedAt": "2017-01-02T15:22:33Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 18,
         "forks": 4,
         "pushedAt": "2017-01-02T15:22:33Z",
@@ -35208,6 +35656,14 @@
         "pushedAt": "2026-12-04T11:20:33Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8,
+        "forks": 1,
+        "pushedAt": "2026-12-04T11:20:33Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "chibat/chrome-extension-typescript-starter": [
@@ -35812,6 +36268,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2823,
+        "forks": 458,
+        "pushedAt": "2026-12-06T22:06:05Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2823,
         "forks": 458,
         "pushedAt": "2026-12-06T22:06:05Z",
@@ -36426,6 +36890,14 @@
         "pushedAt": "2026-12-13T07:55:44Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 42,
+        "forks": 3,
+        "pushedAt": "2026-12-13T15:18:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ckfanzhe/minecraft-easyserver": [
@@ -37030,6 +37502,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 13,
+        "forks": 3,
+        "pushedAt": "2025-09-08T00:39:20Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 13,
         "forks": 3,
         "pushedAt": "2025-09-08T00:39:20Z",
@@ -37644,6 +38124,14 @@
         "pushedAt": "2026-12-09T23:13:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5622,
+        "forks": 233,
+        "pushedAt": "2026-12-09T23:13:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "codercup/unibest": [
@@ -38253,6 +38741,14 @@
         "pushedAt": "2026-03-28T01:33:24Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2861,
+        "forks": 288,
+        "pushedAt": "2026-03-28T01:33:24Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "cqzhangxin/ai-reconciliation": [
@@ -38857,6 +39353,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11,
+        "forks": 4,
+        "pushedAt": "2026-07-15T07:58:46Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11,
         "forks": 4,
         "pushedAt": "2026-07-15T07:58:46Z",
@@ -39471,6 +39975,14 @@
         "pushedAt": "2026-12-08T19:28:56Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 25,
+        "forks": 6,
+        "pushedAt": "2026-12-08T19:28:56Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "crewbeelab/waggle": [
@@ -40075,6 +40587,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 1,
+        "pushedAt": "2026-12-08T19:55:00Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 1,
         "pushedAt": "2026-12-08T19:55:00Z",
@@ -40689,6 +41209,14 @@
         "pushedAt": "2026-12-10T19:27:22Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4191,
+        "forks": 245,
+        "pushedAt": "2026-12-10T19:27:22Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "cs-tao/whu-library-seat": [
@@ -41293,6 +41821,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 811,
+        "forks": 26,
+        "pushedAt": "2023-10-01T06:51:04Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 811,
         "forks": 26,
         "pushedAt": "2023-10-01T06:51:04Z",
@@ -41907,6 +42443,14 @@
         "pushedAt": "2024-02-27T11:28:19Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6157,
+        "forks": 577,
+        "pushedAt": "2024-02-27T11:28:19Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "cuartpyaw/lazytabs": [
@@ -42511,6 +43055,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-09-27T05:47:55Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-09-27T05:47:55Z",
@@ -43125,6 +43677,14 @@
         "pushedAt": "2025-07-01T18:22:54Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 306,
+        "forks": 45,
+        "pushedAt": "2025-07-01T18:22:54Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "d2learn/xlings": [
@@ -43734,6 +44294,14 @@
         "pushedAt": "2026-12-13T13:46:47Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 622,
+        "forks": 51,
+        "pushedAt": "2026-12-14T15:00:27Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "daily-ac/omnireach": [
@@ -44338,6 +44906,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 24,
+        "forks": 0,
+        "pushedAt": "2026-11-03T06:29:25Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 24,
         "forks": 0,
         "pushedAt": "2026-11-03T06:29:25Z",
@@ -44952,6 +45528,14 @@
         "pushedAt": "2026-11-26T15:23:06Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 87,
+        "forks": 6,
+        "pushedAt": "2026-11-26T15:23:06Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "daya0576/beaverhabits": [
@@ -45561,6 +46145,14 @@
         "pushedAt": "2026-12-13T05:29:08Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1874,
+        "forks": 90,
+        "pushedAt": "2026-12-13T23:02:41Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ddzy/fe-necessary-book": [
@@ -46165,6 +46757,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1459,
+        "forks": 181,
+        "pushedAt": "2020-09-14T02:02:30Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1459,
         "forks": 181,
         "pushedAt": "2020-09-14T02:02:30Z",
@@ -46779,6 +47379,14 @@
         "pushedAt": "2018-04-03T06:41:07Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 50,
+        "forks": 3,
+        "pushedAt": "2018-04-03T06:41:07Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "deweyreed/clipboardcleaner": [
@@ -47383,6 +47991,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 150,
+        "forks": 16,
+        "pushedAt": "2022-11-12T02:53:32Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 150,
         "forks": 16,
         "pushedAt": "2022-11-12T02:53:32Z",
@@ -47997,6 +48613,14 @@
         "pushedAt": "2026-04-04T14:45:32Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-04-04T14:45:32Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "dorylab/dory": [
@@ -48606,6 +49230,14 @@
         "pushedAt": "2026-12-11T09:56:30Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 339,
+        "forks": 24,
+        "pushedAt": "2026-12-14T15:33:45Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "dreamer365/topspeed-image-compressor": [
@@ -49210,6 +49842,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 236,
+        "forks": 6,
+        "pushedAt": "2025-07-05T00:11:23Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 236,
         "forks": 6,
         "pushedAt": "2025-07-05T00:11:23Z",
@@ -49824,6 +50464,14 @@
         "pushedAt": "2026-12-07T12:59:28Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2154,
+        "forks": 413,
+        "pushedAt": "2026-12-14T06:37:23Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "duchengyao/gpu-based-image-stitching": [
@@ -50428,6 +51076,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 100,
+        "forks": 18,
+        "pushedAt": "2024-03-05T09:24:52Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 100,
         "forks": 18,
         "pushedAt": "2024-03-05T09:24:52Z",
@@ -51042,6 +51698,14 @@
         "pushedAt": "2026-02-25T05:42:37Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7,
+        "forks": 1,
+        "pushedAt": "2026-02-25T05:42:37Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "duckduckstudio/github-labels-manager": [
@@ -51646,6 +52310,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-01-31T15:44:46Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 0,
         "pushedAt": "2026-01-31T15:44:46Z",
@@ -52437,6 +53109,14 @@
         "pushedAt": "2024-04-28T04:48:11Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2024-04-28T04:48:11Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "duckduckstudio/sundry": [
@@ -53041,6 +53721,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 13,
+        "forks": 2,
+        "pushedAt": "2026-12-08T10:38:33Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 13,
         "forks": 2,
         "pushedAt": "2026-12-08T10:38:33Z",
@@ -53655,6 +54343,14 @@
         "pushedAt": "2026-11-10T02:57:32Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 37,
+        "forks": 9,
+        "pushedAt": "2026-11-10T02:57:32Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "dwwkf520/remotion-vedio-edit": [
@@ -54259,6 +54955,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-07-21T08:26:34Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-07-21T08:26:34Z",
@@ -54873,6 +55577,14 @@
         "pushedAt": "2025-03-13T06:56:27Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 78,
+        "forks": 20,
+        "pushedAt": "2025-03-13T06:56:27Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "eatmoreduck/boss-zhipin-scraper": [
@@ -55478,6 +56190,14 @@
       {
         "date": "2026-12-13",
         "stars": 1877,
+        "forks": 246,
+        "pushedAt": "2026-12-01T08:27:12Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1879,
         "forks": 246,
         "pushedAt": "2026-12-01T08:27:12Z",
         "archived": false,
@@ -56091,6 +56811,14 @@
         "pushedAt": "2026-05-31T04:03:14Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 335,
+        "forks": 35,
+        "pushedAt": "2026-05-31T04:03:14Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "ethanyoq/agent-xiaohongshu-workbench": [
@@ -56695,6 +57423,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 187,
+        "forks": 23,
+        "pushedAt": "2026-09-07T01:57:32Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 187,
         "forks": 23,
         "pushedAt": "2026-09-07T01:57:32Z",
@@ -57309,6 +58045,14 @@
         "pushedAt": "2026-07-18T09:41:05Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 3,
+        "pushedAt": "2026-07-18T09:41:05Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "ethanyoq/ai-novel-writer": [
@@ -57916,6 +58660,14 @@
         "stars": 3292,
         "forks": 404,
         "pushedAt": "2026-12-13T14:24:55Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3335,
+        "forks": 410,
+        "pushedAt": "2026-12-14T14:49:18Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -58527,6 +59279,14 @@
         "pushedAt": "2026-12-08T14:28:23Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 572,
+        "forks": 61,
+        "pushedAt": "2026-12-08T14:28:23Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ethanyoq/whisper-input": [
@@ -59131,6 +59891,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 58,
+        "forks": 7,
+        "pushedAt": "2026-09-25T09:23:46Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 58,
         "forks": 7,
         "pushedAt": "2026-09-25T09:23:46Z",
@@ -59745,6 +60513,14 @@
         "pushedAt": "2026-12-13T11:51:27Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 21,
+        "forks": 2,
+        "pushedAt": "2026-12-14T07:14:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "everydoc/jrebel-license-server": [
@@ -60349,6 +61125,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 76,
+        "forks": 48,
+        "pushedAt": "2026-10-16T16:00:48Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 76,
         "forks": 48,
         "pushedAt": "2026-10-16T16:00:48Z",
@@ -60963,6 +61747,14 @@
         "pushedAt": "2026-12-13T14:22:27Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5232,
+        "forks": 145,
+        "pushedAt": "2026-12-13T15:01:20Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "facebook/docusaurus": [
@@ -61572,6 +62364,14 @@
         "pushedAt": "2026-12-12T10:22:52Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 66904,
+        "forks": 10164,
+        "pushedAt": "2026-12-12T10:22:52Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "fangnan700/ai-aides": [
@@ -62176,6 +62976,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 21,
+        "forks": 3,
+        "pushedAt": "2023-04-01T15:35:43Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 21,
         "forks": 3,
         "pushedAt": "2023-04-01T15:35:43Z",
@@ -62790,6 +63598,14 @@
         "pushedAt": "2023-06-15T03:47:04Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7,
+        "forks": 0,
+        "pushedAt": "2023-06-15T03:47:04Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "flyun/chatair": [
@@ -63394,6 +64210,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 829,
+        "forks": 67,
+        "pushedAt": "2025-10-13T15:20:17Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 829,
         "forks": 67,
         "pushedAt": "2025-10-13T15:20:17Z",
@@ -64008,6 +64832,14 @@
         "pushedAt": "2026-06-14T08:34:15Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8,
+        "forks": 5,
+        "pushedAt": "2026-06-14T08:34:15Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "gaodeng/biu-for-readhub": [
@@ -64612,6 +65444,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 77,
+        "forks": 5,
+        "pushedAt": "2018-11-08T18:26:32Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 77,
         "forks": 5,
         "pushedAt": "2018-11-08T18:26:32Z",
@@ -65226,6 +66066,14 @@
         "pushedAt": "2026-11-24T10:17:54Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1337,
+        "forks": 85,
+        "pushedAt": "2026-11-24T10:17:54Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "gcwing/bitfun": [
@@ -65833,6 +66681,14 @@
         "stars": 4799,
         "forks": 335,
         "pushedAt": "2026-12-13T09:59:01Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4802,
+        "forks": 335,
+        "pushedAt": "2026-12-14T15:30:15Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -66444,6 +67300,14 @@
         "pushedAt": "2026-12-13T13:26:43Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3765,
+        "forks": 267,
+        "pushedAt": "2026-12-13T13:26:43Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "geektcp/namjagbarwa-wow": [
@@ -67048,6 +67912,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 857,
+        "forks": 237,
+        "pushedAt": "2026-01-30T10:36:20Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 857,
         "forks": 237,
         "pushedAt": "2026-01-30T10:36:20Z",
@@ -67662,6 +68534,14 @@
         "pushedAt": "2026-12-13T13:45:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 595,
+        "forks": 33,
+        "pushedAt": "2026-12-14T10:20:27Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "gingiris/gingiris-aso-growth": [
@@ -68266,6 +69146,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 13,
+        "forks": 2,
+        "pushedAt": "2026-05-07T03:02:03Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 13,
         "forks": 2,
         "pushedAt": "2026-05-07T03:02:03Z",
@@ -68880,6 +69768,14 @@
         "pushedAt": "2026-05-07T03:02:01Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 108,
+        "forks": 11,
+        "pushedAt": "2026-05-07T03:02:01Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "gingiris/gingiris-launch": [
@@ -69484,6 +70380,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 215,
+        "forks": 28,
+        "pushedAt": "2026-05-07T03:01:55Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 215,
         "forks": 28,
         "pushedAt": "2026-05-07T03:01:55Z",
@@ -70098,6 +71002,14 @@
         "pushedAt": "2026-05-07T03:01:58Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 269,
+        "forks": 39,
+        "pushedAt": "2026-05-07T03:01:58Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "gingiris/growth-tools": [
@@ -70702,6 +71614,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 188,
+        "forks": 12,
+        "pushedAt": "2026-05-28T02:11:17Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 188,
         "forks": 12,
         "pushedAt": "2026-05-28T02:11:17Z",
@@ -71316,6 +72236,14 @@
         "pushedAt": "2026-12-03T05:14:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2326,
+        "forks": 89,
+        "pushedAt": "2026-12-03T05:14:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "gngpp/opengpt": [
@@ -71920,6 +72848,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1669,
+        "forks": 274,
+        "pushedAt": "2025-06-01T08:28:37Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1669,
         "forks": 274,
         "pushedAt": "2025-06-01T08:28:37Z",
@@ -72534,6 +73470,14 @@
         "pushedAt": "2025-10-14T05:03:46Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 744,
+        "forks": 86,
+        "pushedAt": "2025-10-14T05:03:46Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "godfengliang/billcraft": [
@@ -73138,6 +74082,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 1,
+        "pushedAt": "2026-05-16T14:12:21Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 1,
         "pushedAt": "2026-05-16T14:12:21Z",
@@ -73752,6 +74704,14 @@
         "pushedAt": "2026-08-18T15:19:36Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 42,
+        "forks": 20,
+        "pushedAt": "2026-08-18T15:19:36Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "groupultra/telegram-search": [
@@ -74361,6 +75321,14 @@
         "pushedAt": "2026-12-08T15:18:40Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4162,
+        "forks": 280,
+        "pushedAt": "2026-12-08T15:18:40Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "gwills163/howuseaiinappenginnering": [
@@ -74965,6 +75933,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11,
+        "forks": 4,
+        "pushedAt": "2023-12-17T02:35:55Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11,
         "forks": 4,
         "pushedAt": "2023-12-17T02:35:55Z",
@@ -75579,6 +76555,14 @@
         "pushedAt": "2026-11-06T13:00:29Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 628,
+        "forks": 31,
+        "pushedAt": "2026-11-06T13:00:29Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "hacklcx/hfish": [
@@ -76183,6 +77167,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4562,
+        "forks": 676,
+        "pushedAt": "2026-03-13T02:45:42Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4562,
         "forks": 676,
         "pushedAt": "2026-03-13T02:45:42Z",
@@ -76797,6 +77789,14 @@
         "pushedAt": "2026-02-05T15:34:45Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4119,
+        "forks": 549,
+        "pushedAt": "2026-02-05T15:34:45Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "hanshuaikang/nezha": [
@@ -77402,6 +78402,14 @@
       {
         "date": "2026-12-13",
         "stars": 1903,
+        "forks": 173,
+        "pushedAt": "2026-09-17T15:32:45Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1901,
         "forks": 173,
         "pushedAt": "2026-09-17T15:32:45Z",
         "archived": false,
@@ -78015,6 +79023,14 @@
         "pushedAt": "2026-09-14T02:07:19Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2265,
+        "forks": 206,
+        "pushedAt": "2026-09-14T02:07:19Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "hipepper/egressguard": [
@@ -78619,6 +79635,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 8,
+        "forks": 0,
+        "pushedAt": "2026-09-11T01:18:45Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 8,
         "forks": 0,
         "pushedAt": "2026-09-11T01:18:45Z",
@@ -79233,6 +80257,14 @@
         "pushedAt": "2026-04-13T07:14:10Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2206,
+        "forks": 614,
+        "pushedAt": "2026-04-13T07:14:10Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "hongshuo-wang/tomljump": [
@@ -79837,6 +80869,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-09-20T02:57:31Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-09-20T02:57:31Z",
@@ -80451,6 +81491,14 @@
         "pushedAt": "2026-11-24T09:07:40Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 89,
+        "forks": 16,
+        "pushedAt": "2026-11-24T09:07:40Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "hoochanlon/free-ntfs-for-mac": [
@@ -81058,6 +82106,14 @@
         "stars": 2555,
         "forks": 177,
         "pushedAt": "2026-12-13T14:16:19Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2556,
+        "forks": 177,
+        "pushedAt": "2026-12-14T15:09:56Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -81669,6 +82725,14 @@
         "pushedAt": "2026-07-15T04:18:46Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 230,
+        "forks": 46,
+        "pushedAt": "2026-07-15T04:18:46Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "hui-zz/runany": [
@@ -82273,6 +83337,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1070,
+        "forks": 102,
+        "pushedAt": "2023-10-05T15:30:30Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1070,
         "forks": 102,
         "pushedAt": "2023-10-05T15:30:30Z",
@@ -82887,6 +83959,14 @@
         "pushedAt": "2022-06-17T02:14:14Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 117,
+        "forks": 37,
+        "pushedAt": "2022-06-17T02:14:14Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "huilang-me/cf-server-monitor": [
@@ -83496,6 +84576,14 @@
         "pushedAt": "2026-12-08T15:38:11Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4147,
+        "forks": 4124,
+        "pushedAt": "2026-12-14T09:41:07Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "huqingyang/luoo.qy": [
@@ -84100,6 +85188,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 536,
+        "forks": 69,
+        "pushedAt": "2024-08-11T17:45:17Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 536,
         "forks": 69,
         "pushedAt": "2024-08-11T17:45:17Z",
@@ -84714,6 +85810,14 @@
         "pushedAt": "2024-08-11T17:47:32Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 118,
+        "forks": 13,
+        "pushedAt": "2024-08-11T17:47:32Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "hushenghao/androideastereggs": [
@@ -85321,6 +86425,14 @@
         "stars": 1361,
         "forks": 89,
         "pushedAt": "2026-12-12T20:34:54Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1362,
+        "forks": 89,
+        "pushedAt": "2026-12-14T07:55:10Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -85932,6 +87044,14 @@
         "pushedAt": "2026-12-13T04:26:26Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 129,
+        "forks": 8,
+        "pushedAt": "2026-12-14T06:27:26Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "iamcorey/birth": [
@@ -86541,6 +87661,14 @@
         "pushedAt": "2026-08-29T14:49:55Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 634,
+        "forks": 28,
+        "pushedAt": "2026-08-29T14:49:55Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "iamcorey/kooky": [
@@ -87145,6 +88273,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 657,
+        "forks": 46,
+        "pushedAt": "2026-11-28T15:14:11Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 657,
         "forks": 46,
         "pushedAt": "2026-11-28T15:14:11Z",
@@ -87759,6 +88895,14 @@
         "pushedAt": "2026-12-13T06:36:34Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1126,
+        "forks": 48,
+        "pushedAt": "2026-12-14T14:51:28Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "imeiju/imeiju_mac": [
@@ -88363,6 +89507,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 219,
+        "forks": 37,
+        "pushedAt": "2022-05-16T18:29:59Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 219,
         "forks": 37,
         "pushedAt": "2022-05-16T18:29:59Z",
@@ -88977,6 +90129,14 @@
         "pushedAt": "2017-12-27T10:30:59Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 23,
+        "forks": 13,
+        "pushedAt": "2017-12-27T10:30:59Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "imlinhanchao/growth-diary": [
@@ -89581,6 +90741,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 7,
+        "forks": 4,
+        "pushedAt": "2026-12-10T09:38:26Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 7,
         "forks": 4,
         "pushedAt": "2026-12-10T09:38:26Z",
@@ -90195,6 +91363,14 @@
         "pushedAt": "2020-03-06T16:24:28Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 22,
+        "forks": 1,
+        "pushedAt": "2020-03-06T16:24:28Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "imlinhanchao/ngx_proxy_wiki": [
@@ -90799,6 +91975,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 51,
+        "forks": 16,
+        "pushedAt": "2023-02-01T14:58:39Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 51,
         "forks": 16,
         "pushedAt": "2023-02-01T14:58:39Z",
@@ -91413,6 +92597,14 @@
         "pushedAt": "2022-07-06T09:58:56Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 23,
+        "forks": 1,
+        "pushedAt": "2022-07-06T09:58:56Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "imlinhanchao/sticky_notes": [
@@ -92017,6 +93209,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 64,
+        "forks": 11,
+        "pushedAt": "2025-09-06T10:18:01Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 64,
         "forks": 11,
         "pushedAt": "2025-09-06T10:18:01Z",
@@ -92631,6 +93831,14 @@
         "pushedAt": "2025-11-04T11:22:21Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1199,
+        "forks": 120,
+        "pushedAt": "2025-11-04T11:22:21Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "inngest/inngest": [
@@ -93240,6 +94448,14 @@
         "pushedAt": "2026-12-13T13:28:20Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6128,
+        "forks": 414,
+        "pushedAt": "2026-12-14T15:31:50Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "inspurer/workattendancesystem": [
@@ -93844,6 +95060,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 669,
+        "forks": 217,
+        "pushedAt": "2025-08-20T11:21:36Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 669,
         "forks": 217,
         "pushedAt": "2025-08-20T11:21:36Z",
@@ -94458,6 +95682,14 @@
         "pushedAt": "2026-06-18T02:20:16Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1185,
+        "forks": 299,
+        "pushedAt": "2026-06-18T02:20:16Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "jackeyhate9/adeve": [
@@ -95062,6 +96294,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-07-24T14:34:55Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-07-24T14:34:55Z",
@@ -95676,6 +96916,14 @@
         "pushedAt": "2026-07-24T14:35:56Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-07-24T14:35:56Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "jahnli/awesome-flutter-plugins": [
@@ -96280,6 +97528,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1861,
+        "forks": 172,
+        "pushedAt": "2026-07-24T06:50:58Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1861,
         "forks": 172,
         "pushedAt": "2026-07-24T06:50:58Z",
@@ -97425,6 +98681,14 @@
         "pushedAt": "2026-10-02T06:09:10Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 11,
+        "forks": 2,
+        "pushedAt": "2026-10-02T06:09:10Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "jaychouchannel/plotcraft": [
@@ -98029,6 +99293,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 19,
+        "forks": 1,
+        "pushedAt": "2026-08-17T00:33:37Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 19,
         "forks": 1,
         "pushedAt": "2026-08-17T00:33:37Z",
@@ -98643,6 +99915,14 @@
         "pushedAt": "2026-07-28T05:36:30Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-07-28T05:36:30Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "jaychouchannel/tourism_management_system": [
@@ -99247,6 +100527,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 34,
+        "forks": 2,
+        "pushedAt": "2026-08-18T01:24:00Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 34,
         "forks": 2,
         "pushedAt": "2026-08-18T01:24:00Z",
@@ -99861,6 +101149,14 @@
         "pushedAt": "2024-03-24T09:15:57Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 42,
+        "forks": 8,
+        "pushedAt": "2024-03-24T09:15:57Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "jezemy/videosubscanplayer": [
@@ -100465,6 +101761,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 27,
+        "forks": 6,
+        "pushedAt": "2021-02-20T12:24:38Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 27,
         "forks": 6,
         "pushedAt": "2021-02-20T12:24:38Z",
@@ -101079,6 +102383,14 @@
         "pushedAt": "2025-08-29T01:53:41Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8957,
+        "forks": 988,
+        "pushedAt": "2025-08-29T01:53:41Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "jianchang512/pyvideotrans": [
@@ -101688,6 +103000,14 @@
         "pushedAt": "2026-12-13T14:16:42Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 20085,
+        "forks": 2526,
+        "pushedAt": "2026-12-14T15:12:38Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "jianchang512/vocal-separate": [
@@ -102292,6 +103612,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1979,
+        "forks": 223,
+        "pushedAt": "2024-11-26T06:47:03Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1979,
         "forks": 223,
         "pushedAt": "2024-11-26T06:47:03Z",
@@ -102906,6 +104234,14 @@
         "pushedAt": "2023-01-05T10:41:35Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 1,
+        "pushedAt": "2023-01-05T10:41:35Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "jiangbolee/weatherwx": [
@@ -103510,6 +104846,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 77,
+        "forks": 21,
+        "pushedAt": "2018-07-22T12:37:27Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 77,
         "forks": 21,
         "pushedAt": "2018-07-22T12:37:27Z",
@@ -104124,6 +105468,14 @@
         "pushedAt": "2026-12-12T14:17:27Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3755,
+        "forks": 534,
+        "pushedAt": "2026-12-12T14:17:27Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "jingkecn/interactive-math-pad-android": [
@@ -104728,6 +106080,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 18,
+        "forks": 3,
+        "pushedAt": "2020-12-19T15:12:49Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 18,
         "forks": 3,
         "pushedAt": "2020-12-19T15:12:49Z",
@@ -105342,6 +106702,14 @@
         "pushedAt": "2020-07-08T01:58:26Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 15,
+        "forks": 0,
+        "pushedAt": "2020-07-08T01:58:26Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "jingmatrix/chromext": [
@@ -105951,6 +107319,14 @@
         "pushedAt": "2026-12-03T08:03:26Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1203,
+        "forks": 110,
+        "pushedAt": "2026-12-14T08:02:56Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "jingyuan-zheng/texttray": [
@@ -106555,6 +107931,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 9,
+        "forks": 0,
+        "pushedAt": "2026-09-29T22:24:47Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 9,
         "forks": 0,
         "pushedAt": "2026-09-29T22:24:47Z",
@@ -107169,6 +108553,14 @@
         "pushedAt": "2025-10-27T06:42:26Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4884,
+        "forks": 660,
+        "pushedAt": "2025-10-27T06:42:26Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "jray0108/shuying": [
@@ -107773,6 +109165,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 10,
+        "forks": 0,
+        "pushedAt": "2022-01-09T15:58:09Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 10,
         "forks": 0,
         "pushedAt": "2022-01-09T15:58:09Z",
@@ -108387,6 +109787,14 @@
         "pushedAt": "2022-12-14T20:28:40Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 9,
+        "forks": 2,
+        "pushedAt": "2022-12-14T20:28:40Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "justlovemaki/aiclient-2-api": [
@@ -108991,6 +110399,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 9053,
+        "forks": 1403,
+        "pushedAt": "2026-12-12T04:24:16Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 9053,
         "forks": 1403,
         "pushedAt": "2026-12-12T04:24:16Z",
@@ -109605,6 +111021,14 @@
         "pushedAt": "2026-11-13T11:44:52Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3388,
+        "forks": 502,
+        "pushedAt": "2026-11-13T11:44:52Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "kanglin/rabbitim": [
@@ -110210,6 +111634,14 @@
       {
         "date": "2026-12-13",
         "stars": 551,
+        "forks": 257,
+        "pushedAt": "2026-10-02T22:05:02Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 552,
         "forks": 257,
         "pushedAt": "2026-10-02T22:05:02Z",
         "archived": false,
@@ -110823,6 +112255,14 @@
         "pushedAt": "2026-12-13T04:12:09Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 337,
+        "forks": 82,
+        "pushedAt": "2026-12-14T08:26:02Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "kasuganosoras/pigeon": [
@@ -111432,6 +112872,14 @@
         "pushedAt": "2026-12-07T11:47:18Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 435,
+        "forks": 73,
+        "pushedAt": "2026-12-07T11:47:18Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "kay53n/rusty-req": [
@@ -112036,6 +113484,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 299,
+        "forks": 15,
+        "pushedAt": "2026-11-25T07:20:11Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 299,
         "forks": 15,
         "pushedAt": "2026-11-25T07:20:11Z",
@@ -112883,6 +114339,14 @@
         "pushedAt": "2022-01-13T00:46:14Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 785,
+        "forks": 140,
+        "pushedAt": "2022-01-13T00:46:14Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "kid-joker/npm-deprecated-check": [
@@ -113487,6 +114951,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 42,
+        "forks": 3,
+        "pushedAt": "2026-12-01T15:16:13Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 42,
         "forks": 3,
         "pushedAt": "2026-12-01T15:16:13Z",
@@ -114101,6 +115573,14 @@
         "pushedAt": "2026-11-15T04:56:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 386,
+        "forks": 13,
+        "pushedAt": "2026-11-15T04:56:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "klemperer/binglish": [
@@ -114705,6 +116185,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 192,
+        "forks": 18,
+        "pushedAt": "2026-10-08T12:46:56Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 192,
         "forks": 18,
         "pushedAt": "2026-10-08T12:46:56Z",
@@ -115319,6 +116807,14 @@
         "pushedAt": "2026-11-11T06:33:01Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 13,
+        "forks": 3,
+        "pushedAt": "2026-11-11T06:33:01Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "kuingsmile/pichoro": [
@@ -115923,6 +117419,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1018,
+        "forks": 60,
+        "pushedAt": "2026-01-05T14:53:49Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1018,
         "forks": 60,
         "pushedAt": "2026-01-05T14:53:49Z",
@@ -116537,6 +118041,14 @@
         "pushedAt": "2026-12-13T04:33:38Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3816,
+        "forks": 159,
+        "pushedAt": "2026-12-14T09:22:40Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "kwf2030/hiprice-chatbot": [
@@ -117141,6 +118653,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 88,
+        "forks": 9,
+        "pushedAt": "2018-12-19T02:48:36Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 88,
         "forks": 9,
         "pushedAt": "2018-12-19T02:48:36Z",
@@ -117755,6 +119275,14 @@
         "pushedAt": "2026-11-26T04:38:36Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 40,
+        "forks": 3,
+        "pushedAt": "2026-11-26T04:38:36Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "laosanyuan/daolang": [
@@ -118359,6 +119887,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 16,
+        "forks": 3,
+        "pushedAt": "2026-04-17T09:53:39Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 16,
         "forks": 3,
         "pushedAt": "2026-04-17T09:53:39Z",
@@ -118973,6 +120509,14 @@
         "pushedAt": "2024-11-25T04:42:44Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 37,
+        "forks": 7,
+        "pushedAt": "2024-11-25T04:42:44Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "laosanyuan/huohuan": [
@@ -119577,6 +121121,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 298,
+        "forks": 45,
+        "pushedAt": "2023-10-04T05:36:11Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 298,
         "forks": 45,
         "pushedAt": "2023-10-04T05:36:11Z",
@@ -120191,6 +121743,14 @@
         "pushedAt": "2025-02-07T08:38:43Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2025-02-07T08:38:43Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "lencx/chatgpt": [
@@ -120797,6 +122357,14 @@
         "date": "2026-12-13",
         "stars": 54723,
         "forks": 6156,
+        "pushedAt": "2024-08-29T17:58:11Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 54731,
+        "forks": 6153,
         "pushedAt": "2024-08-29T17:58:11Z",
         "archived": false,
         "activity": "inactive-year"
@@ -121409,6 +122977,14 @@
         "pushedAt": "2026-02-22T12:58:39Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 1,
+        "pushedAt": "2026-02-22T12:58:39Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "lhc70000/iina": [
@@ -122016,6 +123592,14 @@
         "stars": 47523,
         "forks": 3030,
         "pushedAt": "2026-12-13T13:54:06Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 47533,
+        "forks": 3032,
+        "pushedAt": "2026-12-14T01:49:15Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -122764,6 +124348,14 @@
         "pushedAt": "2026-10-07T11:51:43Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 12,
+        "forks": 4,
+        "pushedAt": "2026-10-07T11:51:43Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "lian-yang/trans": [
@@ -123368,6 +124960,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-04-01T13:35:37Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 0,
         "pushedAt": "2026-04-01T13:35:37Z",
@@ -123982,6 +125582,14 @@
         "pushedAt": "2025-06-20T02:37:07Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 995,
+        "forks": 239,
+        "pushedAt": "2025-06-20T02:37:07Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "lihaoyun6/quickrecorder": [
@@ -124588,6 +126196,14 @@
         "date": "2026-12-13",
         "stars": 8862,
         "forks": 551,
+        "pushedAt": "2025-06-11T07:47:27Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8865,
+        "forks": 550,
         "pushedAt": "2025-06-11T07:47:27Z",
         "archived": false,
         "activity": "inactive-year"
@@ -125200,6 +126816,14 @@
         "pushedAt": "2026-12-08T09:15:24Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2152,
+        "forks": 172,
+        "pushedAt": "2026-12-14T03:24:48Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "liudf0716/apfree_wifidog": [
@@ -125804,6 +127428,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 10,
+        "forks": 8,
+        "pushedAt": "2023-01-26T02:38:00Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 10,
         "forks": 8,
         "pushedAt": "2023-01-26T02:38:00Z",
@@ -126418,6 +128050,14 @@
         "pushedAt": "2026-12-09T05:45:50Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 861,
+        "forks": 135,
+        "pushedAt": "2026-12-09T05:45:50Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "liujingxing/rxhttp": [
@@ -127022,6 +128662,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3812,
+        "forks": 461,
+        "pushedAt": "2026-12-11T11:21:23Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3812,
         "forks": 461,
         "pushedAt": "2026-12-11T11:21:23Z",
@@ -127636,6 +129284,14 @@
         "pushedAt": "2022-08-13T14:39:17Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 354,
+        "forks": 38,
+        "pushedAt": "2022-08-13T14:39:17Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "liyupi/ceshiya": [
@@ -128240,6 +129896,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 433,
+        "forks": 62,
+        "pushedAt": "2026-11-23T06:16:02Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 433,
         "forks": 62,
         "pushedAt": "2026-11-23T06:16:02Z",
@@ -128854,6 +130518,14 @@
         "pushedAt": "2026-11-23T06:46:51Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1495,
+        "forks": 551,
+        "pushedAt": "2026-11-23T06:46:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "liyupi/sql-generator": [
@@ -129463,6 +131135,14 @@
         "pushedAt": "2026-11-23T06:16:22Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3411,
+        "forks": 682,
+        "pushedAt": "2026-11-23T06:16:22Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "liyupi/sql-mother": [
@@ -130068,6 +131748,14 @@
       {
         "date": "2026-12-13",
         "stars": 4549,
+        "forks": 435,
+        "pushedAt": "2026-11-23T06:07:28Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4551,
         "forks": 435,
         "pushedAt": "2026-11-23T06:07:28Z",
         "archived": false,
@@ -130681,6 +132369,14 @@
         "pushedAt": "2026-11-23T06:16:55Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 888,
+        "forks": 354,
+        "pushedAt": "2026-11-23T06:16:55Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "liyupi/yuindex": [
@@ -131290,6 +132986,14 @@
         "pushedAt": "2026-11-23T06:07:24Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2112,
+        "forks": 705,
+        "pushedAt": "2026-11-23T06:07:24Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "loxi-opensource/luna-swapping": [
@@ -131894,6 +133598,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 366,
+        "forks": 75,
+        "pushedAt": "2025-01-01T19:00:00Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 366,
         "forks": 75,
         "pushedAt": "2025-01-01T19:00:00Z",
@@ -132508,6 +134220,14 @@
         "pushedAt": "2026-12-08T09:40:09Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 57,
+        "forks": 17,
+        "pushedAt": "2026-12-08T09:40:09Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "luoxuhai/nightvision": [
@@ -133112,6 +134832,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 316,
+        "forks": 35,
+        "pushedAt": "2023-08-13T00:34:29Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 316,
         "forks": 35,
         "pushedAt": "2023-08-13T00:34:29Z",
@@ -133726,6 +135454,14 @@
         "pushedAt": "2026-03-31T09:59:49Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7,
+        "forks": 1,
+        "pushedAt": "2026-03-31T09:59:49Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "lvdunn/wechatassistant": [
@@ -134330,6 +136066,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 47,
+        "forks": 12,
+        "pushedAt": "2019-11-21T06:49:59Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 47,
         "forks": 12,
         "pushedAt": "2019-11-21T06:49:59Z",
@@ -134944,6 +136688,14 @@
         "pushedAt": "2018-07-19T11:20:36Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 158,
+        "forks": 24,
+        "pushedAt": "2018-07-19T11:20:36Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "magiclu550/edclass4j": [
@@ -135548,6 +137300,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 23,
+        "forks": 5,
+        "pushedAt": "2022-12-14T20:41:35Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 23,
         "forks": 5,
         "pushedAt": "2022-12-14T20:41:35Z",
@@ -136162,6 +137922,14 @@
         "pushedAt": "2019-09-12T15:15:02Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2019-09-12T15:15:02Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "magiclu550/wenyan-lang_jvm": [
@@ -136766,6 +138534,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 33,
+        "forks": 4,
+        "pushedAt": "2024-10-17T16:24:01Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 33,
         "forks": 4,
         "pushedAt": "2024-10-17T16:24:01Z",
@@ -137380,6 +139156,14 @@
         "pushedAt": "2026-06-30T02:47:06Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 1,
+        "pushedAt": "2026-06-30T02:47:06Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "marchbeta2087/binary_collatz": [
@@ -137984,6 +139768,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-07-15T10:48:58Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-07-15T10:48:58Z",
@@ -138598,6 +140390,14 @@
         "pushedAt": "2026-11-27T08:24:44Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 39,
+        "forks": 10,
+        "pushedAt": "2026-11-27T08:24:44Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "marseventh/cloudflare-imgbed": [
@@ -139204,6 +141004,14 @@
         "date": "2026-12-13",
         "stars": 7054,
         "forks": 9043,
+        "pushedAt": "2026-12-11T09:35:25Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7059,
+        "forks": 9052,
         "pushedAt": "2026-12-11T09:35:25Z",
         "archived": false,
         "activity": "active-30"
@@ -139816,6 +141624,14 @@
         "pushedAt": "2026-11-29T07:44:41Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 219,
+        "forks": 144,
+        "pushedAt": "2026-11-29T07:44:41Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mcpp-community/mcpp": [
@@ -140420,6 +142236,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 246,
+        "forks": 22,
+        "pushedAt": "2026-12-13T04:07:26Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 246,
         "forks": 22,
         "pushedAt": "2026-12-13T04:07:26Z",
@@ -141034,6 +142858,14 @@
         "pushedAt": "2026-12-08T04:27:39Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1165,
+        "forks": 40,
+        "pushedAt": "2026-12-14T15:34:48Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "meekdai/gmeek": [
@@ -141643,6 +143475,14 @@
         "pushedAt": "2026-02-05T05:27:15Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2384,
+        "forks": 376,
+        "pushedAt": "2026-02-05T05:27:15Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "menfre01/waveloom": [
@@ -142247,6 +144087,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 142,
+        "forks": 7,
+        "pushedAt": "2026-11-09T04:01:16Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 142,
         "forks": 7,
         "pushedAt": "2026-11-09T04:01:16Z",
@@ -142861,6 +144709,14 @@
         "pushedAt": "2024-01-16T03:28:21Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1358,
+        "forks": 307,
+        "pushedAt": "2024-01-16T03:28:21Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "meowtec/imagine": [
@@ -143470,6 +145326,14 @@
         "pushedAt": "2026-10-15T04:00:41Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4489,
+        "forks": 320,
+        "pushedAt": "2026-10-15T04:00:41Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "milipolo/arsolarplayswift": [
@@ -144074,6 +145938,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 77,
+        "forks": 19,
+        "pushedAt": "2018-03-25T02:46:53Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 77,
         "forks": 19,
         "pushedAt": "2018-03-25T02:46:53Z",
@@ -144688,6 +146560,14 @@
         "pushedAt": "2026-11-16T06:48:56Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 55,
+        "forks": 18,
+        "pushedAt": "2026-11-16T06:48:56Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mky508/querygpt": [
@@ -145292,6 +147172,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 38,
+        "forks": 0,
+        "pushedAt": "2026-10-24T02:14:51Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 38,
         "forks": 0,
         "pushedAt": "2026-10-24T02:14:51Z",
@@ -145906,6 +147794,14 @@
         "pushedAt": "2023-03-12T12:35:40Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2023-03-12T12:35:40Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "moeru-ai/airi": [
@@ -146515,6 +148411,14 @@
         "pushedAt": "2026-12-13T12:28:16Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 52347,
+        "forks": 5290,
+        "pushedAt": "2026-12-14T13:51:07Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mornhussakuyo-hub/ezc": [
@@ -147119,6 +149023,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 1,
+        "pushedAt": "2026-07-17T11:04:27Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 1,
         "pushedAt": "2026-07-17T11:04:27Z",
@@ -147733,6 +149645,14 @@
         "pushedAt": "2026-12-10T19:10:13Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 13,
+        "forks": 3,
+        "pushedAt": "2026-12-10T19:10:13Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mrxujiang/h5-dooring": [
@@ -148342,6 +150262,14 @@
         "pushedAt": "2026-07-20T15:40:49Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 10015,
+        "forks": 1817,
+        "pushedAt": "2026-07-20T15:40:49Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "msgbyte/tailchat": [
@@ -148946,6 +150874,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3650,
+        "forks": 400,
+        "pushedAt": "2026-11-25T15:39:53Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3650,
         "forks": 400,
         "pushedAt": "2026-11-25T15:39:53Z",
@@ -149560,6 +151496,14 @@
         "pushedAt": "2026-03-24T13:37:03Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 14,
+        "forks": 5,
+        "pushedAt": "2026-03-24T13:37:03Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "mzlogin/guanggoo-android": [
@@ -150164,6 +152108,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 97,
+        "forks": 22,
+        "pushedAt": "2026-12-10T03:39:04Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 97,
         "forks": 22,
         "pushedAt": "2026-12-10T03:39:04Z",
@@ -150778,6 +152730,14 @@
         "pushedAt": "2026-12-13T06:29:32Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 11749,
+        "forks": 2107,
+        "pushedAt": "2026-12-13T06:29:32Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "netdata/netdata": [
@@ -151387,6 +153347,14 @@
         "pushedAt": "2026-12-13T07:36:59Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 81907,
+        "forks": 6771,
+        "pushedAt": "2026-12-14T12:24:04Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "nextauthjs/next-auth": [
@@ -151992,6 +153960,14 @@
       {
         "date": "2026-12-13",
         "stars": 28387,
+        "forks": 4028,
+        "pushedAt": "2026-07-22T19:42:19Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 28388,
         "forks": 4028,
         "pushedAt": "2026-07-22T19:42:19Z",
         "archived": false,
@@ -152605,6 +154581,14 @@
         "pushedAt": "2026-12-09T18:49:02Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3936,
+        "forks": 298,
+        "pushedAt": "2026-12-14T12:01:16Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "niyongsheng/moler": [
@@ -153209,6 +155193,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 16,
+        "forks": 1,
+        "pushedAt": "2026-11-27T05:11:08Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 16,
         "forks": 1,
         "pushedAt": "2026-11-27T05:11:08Z",
@@ -153823,6 +155815,14 @@
         "pushedAt": "2026-12-11T00:20:39Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 119,
+        "forks": 24,
+        "pushedAt": "2026-12-11T00:20:39Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "nodemailer/nodemailer": [
@@ -154432,6 +156432,14 @@
         "pushedAt": "2026-12-09T18:53:06Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 17722,
+        "forks": 1466,
+        "pushedAt": "2026-12-13T17:58:53Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "nojsja/shadowsocks-electron": [
@@ -155036,6 +157044,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 349,
+        "forks": 63,
+        "pushedAt": "2023-06-13T13:57:35Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 349,
         "forks": 63,
         "pushedAt": "2023-06-13T13:57:35Z",
@@ -155650,6 +157666,14 @@
         "pushedAt": "2026-12-13T01:18:51Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4405,
+        "forks": 553,
+        "pushedAt": "2026-12-13T01:18:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "nowork-studio/toprank": [
@@ -156259,6 +158283,14 @@
         "pushedAt": "2026-12-13T01:18:51Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4405,
+        "forks": 553,
+        "pushedAt": "2026-12-13T01:18:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "noyark-system/noyark_oaml_java": [
@@ -156863,6 +158895,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 1,
+        "pushedAt": "2019-05-02T10:35:12Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 1,
         "pushedAt": "2019-05-02T10:35:12Z",
@@ -157477,6 +159517,14 @@
         "pushedAt": "2022-02-12T07:28:10Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 393,
+        "forks": 76,
+        "pushedAt": "2022-02-12T07:28:10Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "opendatalab/labelllm": [
@@ -158081,6 +160129,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1300,
+        "forks": 135,
+        "pushedAt": "2026-07-02T04:54:17Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1300,
         "forks": 135,
         "pushedAt": "2026-07-02T04:54:17Z",
@@ -158695,6 +160751,14 @@
         "pushedAt": "2026-11-22T06:22:07Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1724,
+        "forks": 193,
+        "pushedAt": "2026-11-22T06:22:07Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "openilink/openilink-hub": [
@@ -159299,6 +161363,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1627,
+        "forks": 155,
+        "pushedAt": "2026-06-18T17:22:25Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1627,
         "forks": 155,
         "pushedAt": "2026-06-18T17:22:25Z",
@@ -159913,6 +161985,14 @@
         "pushedAt": "2026-06-26T13:32:53Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 514,
+        "forks": 47,
+        "pushedAt": "2026-06-26T13:32:53Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "panjf2000/ants": [
@@ -160522,6 +162602,14 @@
         "pushedAt": "2026-09-19T13:32:18Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 14525,
+        "forks": 1440,
+        "pushedAt": "2026-09-19T13:32:18Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "panjf2000/gnet": [
@@ -161126,6 +163214,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11283,
+        "forks": 1123,
+        "pushedAt": "2026-07-09T13:43:46Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11283,
         "forks": 1123,
         "pushedAt": "2026-07-09T13:43:46Z",
@@ -161740,6 +163836,14 @@
         "pushedAt": "2026-12-12T16:58:12Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 63469,
+        "forks": 4559,
+        "pushedAt": "2026-12-14T15:26:17Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "phishdestroy/destroylist": [
@@ -162331,6 +164435,14 @@
         "stars": 1984,
         "forks": 509,
         "pushedAt": "2026-12-13T14:18:12Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2176,
+        "forks": 510,
+        "pushedAt": "2026-12-14T15:35:47Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -162937,6 +165049,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-12-08T19:36:49Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-12-08T19:36:49Z",
@@ -163551,6 +165671,14 @@
         "pushedAt": "2026-12-13T10:55:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 44,
+        "forks": 4,
+        "pushedAt": "2026-12-13T10:55:00Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "pjq/rpi": [
@@ -164155,6 +166283,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 57,
+        "forks": 8,
+        "pushedAt": "2024-08-26T15:58:34Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 57,
         "forks": 8,
         "pushedAt": "2024-08-26T15:58:34Z",
@@ -164769,6 +166905,14 @@
         "pushedAt": "2024-07-16T14:03:29Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1257,
+        "forks": 86,
+        "pushedAt": "2024-07-16T14:03:29Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "popcornboom/ezholodotnet": [
@@ -165373,6 +167517,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 80,
+        "forks": 2,
+        "pushedAt": "2026-06-06T12:43:06Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 80,
         "forks": 2,
         "pushedAt": "2026-06-06T12:43:06Z",
@@ -165984,6 +168136,14 @@
         "date": "2026-12-13",
         "stars": 6787,
         "forks": 919,
+        "pushedAt": "2026-12-13T11:55:01Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6788,
+        "forks": 918,
         "pushedAt": "2026-12-13T11:55:01Z",
         "archived": false,
         "activity": "active-30"
@@ -166773,6 +168933,14 @@
         "pushedAt": "2020-04-08T02:19:27Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 239,
+        "forks": 24,
+        "pushedAt": "2020-04-08T02:19:27Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "qeesung/image2ascii": [
@@ -167377,6 +169545,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 981,
+        "forks": 85,
+        "pushedAt": "2022-08-29T04:21:10Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 981,
         "forks": 85,
         "pushedAt": "2022-08-29T04:21:10Z",
@@ -167991,6 +170167,14 @@
         "pushedAt": "2026-07-23T01:59:11Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 64,
+        "forks": 4,
+        "pushedAt": "2026-07-23T01:59:11Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "qiweiii/github-custom-notifier": [
@@ -168595,6 +170779,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 21,
+        "forks": 2,
+        "pushedAt": "2026-11-19T06:24:47Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 21,
         "forks": 2,
         "pushedAt": "2026-11-19T06:24:47Z",
@@ -169209,6 +171401,14 @@
         "pushedAt": "2026-09-18T04:59:48Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 11428,
+        "forks": 3483,
+        "pushedAt": "2026-09-18T04:59:48Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "qwqcode/subrenamer": [
@@ -169813,6 +172013,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1313,
+        "forks": 41,
+        "pushedAt": "2025-03-01T12:36:35Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1313,
         "forks": 41,
         "pushedAt": "2025-03-01T12:36:35Z",
@@ -170427,6 +172635,14 @@
         "pushedAt": "2026-12-11T22:30:15Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4262,
+        "forks": 447,
+        "pushedAt": "2026-12-11T22:30:15Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "redamancy231-create/ai-collaboration-framework": [
@@ -171031,6 +173247,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 8,
+        "forks": 3,
+        "pushedAt": "2026-08-14T13:31:06Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 8,
         "forks": 3,
         "pushedAt": "2026-08-14T13:31:06Z",
@@ -171645,6 +173869,14 @@
         "pushedAt": "2026-08-14T13:31:02Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-08-14T13:31:02Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "redamancy231-create/docx-pipeline": [
@@ -172249,6 +174481,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 7,
+        "forks": 0,
+        "pushedAt": "2026-07-24T16:49:32Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 7,
         "forks": 0,
         "pushedAt": "2026-07-24T16:49:32Z",
@@ -172863,6 +175103,14 @@
         "pushedAt": "2026-08-15T15:11:41Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 1,
+        "pushedAt": "2026-08-15T15:11:41Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "redamancy231-create/independent-review-toolkit": [
@@ -173467,6 +175715,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-07-24T16:45:20Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-07-24T16:45:20Z",
@@ -174081,6 +176337,14 @@
         "pushedAt": "2026-12-13T14:22:23Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 24692,
+        "forks": 2566,
+        "pushedAt": "2026-12-14T15:33:56Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ruanrongman/intelliconnect": [
@@ -174688,6 +176952,14 @@
         "stars": 161,
         "forks": 40,
         "pushedAt": "2026-12-13T09:33:36Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 161,
+        "forks": 40,
+        "pushedAt": "2026-12-14T08:03:53Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -175548,6 +177820,14 @@
         "pushedAt": "2026-07-29T02:40:07Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 3,
+        "pushedAt": "2026-07-29T02:40:07Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "samuelhe52/teleport": [
@@ -176157,6 +178437,14 @@
         "pushedAt": "2026-09-26T13:21:53Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 181,
+        "forks": 9,
+        "pushedAt": "2026-09-26T13:21:53Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "sanjinhub/hexo-theme-geek": [
@@ -176761,6 +179049,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 395,
+        "forks": 64,
+        "pushedAt": "2021-06-05T03:43:35Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 395,
         "forks": 64,
         "pushedAt": "2021-06-05T03:43:35Z",
@@ -177608,6 +179904,14 @@
         "pushedAt": "2026-04-20T12:01:38Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 19285,
+        "forks": 2741,
+        "pushedAt": "2026-04-20T12:01:38Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "shanleiguang/vbooks": [
@@ -178212,6 +180516,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 62,
+        "forks": 9,
+        "pushedAt": "2025-08-21T14:50:00Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 62,
         "forks": 9,
         "pushedAt": "2025-08-21T14:50:00Z",
@@ -178826,6 +181138,14 @@
         "pushedAt": "2026-05-26T12:50:17Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 55,
+        "forks": 42,
+        "pushedAt": "2026-05-26T12:50:17Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "sheepzh/make-zero": [
@@ -179430,6 +181750,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 22,
+        "forks": 4,
+        "pushedAt": "2022-07-23T06:15:45Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 22,
         "forks": 4,
         "pushedAt": "2022-07-23T06:15:45Z",
@@ -180044,6 +182372,14 @@
         "pushedAt": "2026-12-12T00:01:35Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1045,
+        "forks": 84,
+        "pushedAt": "2026-12-14T15:18:36Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "shensky711/pretty-zhihu": [
@@ -180648,6 +182984,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 106,
+        "forks": 20,
+        "pushedAt": "2018-05-03T02:55:59Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 106,
         "forks": 20,
         "pushedAt": "2018-05-03T02:55:59Z",
@@ -181262,6 +183606,14 @@
         "pushedAt": "2018-05-03T03:04:29Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 13,
+        "forks": 1,
+        "pushedAt": "2018-05-03T03:04:29Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "shensven/morphling": [
@@ -181866,6 +184218,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 9,
+        "forks": 1,
+        "pushedAt": "2026-10-12T14:49:32Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 9,
         "forks": 1,
         "pushedAt": "2026-10-12T14:49:32Z",
@@ -182480,6 +184840,14 @@
         "pushedAt": "2024-12-31T06:26:00Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 337,
+        "forks": 21,
+        "pushedAt": "2024-12-31T06:26:00Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "shiyucheng2018/polily": [
@@ -183084,6 +185452,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 15,
+        "forks": 1,
+        "pushedAt": "2026-06-22T18:56:53Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 15,
         "forks": 1,
         "pushedAt": "2026-06-22T18:56:53Z",
@@ -183698,6 +186074,14 @@
         "pushedAt": "2026-09-20T14:50:41Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1331,
+        "forks": 217,
+        "pushedAt": "2026-09-20T14:50:41Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "shuyu-labs/bigbanana-ai-director": [
@@ -184304,6 +186688,14 @@
         "date": "2026-12-13",
         "stars": 2514,
         "forks": 357,
+        "pushedAt": "2026-12-13T05:25:56Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2516,
+        "forks": 358,
         "pushedAt": "2026-12-13T05:25:56Z",
         "archived": false,
         "activity": "active-30"
@@ -184916,6 +187308,14 @@
         "pushedAt": "2026-12-05T15:03:31Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 278,
+        "forks": 44,
+        "pushedAt": "2026-12-05T15:03:31Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "silvren/codex-quota-dot": [
@@ -185520,6 +187920,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 5,
+        "forks": 1,
+        "pushedAt": "2026-11-08T04:37:42Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 5,
         "forks": 1,
         "pushedAt": "2026-11-08T04:37:42Z",
@@ -186134,6 +188542,14 @@
         "pushedAt": "2026-12-13T11:08:39Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3066,
+        "forks": 192,
+        "pushedAt": "2026-12-14T10:34:47Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "simpleapples/fansky": [
@@ -186738,6 +189154,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 74,
+        "forks": 23,
+        "pushedAt": "2022-11-06T14:46:39Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 74,
         "forks": 23,
         "pushedAt": "2022-11-06T14:46:39Z",
@@ -187352,6 +189776,14 @@
         "pushedAt": "2018-03-17T14:33:46Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 1,
+        "pushedAt": "2018-03-17T14:33:46Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "simpleapples/url2qrcode": [
@@ -187956,6 +190388,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 10,
+        "forks": 4,
+        "pushedAt": "2018-10-23T08:09:02Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 10,
         "forks": 4,
         "pushedAt": "2018-10-23T08:09:02Z",
@@ -188570,6 +191010,14 @@
         "pushedAt": "2026-12-13T13:50:41Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1220,
+        "forks": 185,
+        "pushedAt": "2026-12-14T15:35:52Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "snowleopard-io/cogitoagent": [
@@ -189174,6 +191622,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 31,
+        "forks": 4,
+        "pushedAt": "2026-12-10T14:29:36Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 31,
         "forks": 4,
         "pushedAt": "2026-12-10T14:29:36Z",
@@ -189788,6 +192244,14 @@
         "pushedAt": "2026-12-01T03:39:28Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 60,
+        "forks": 2,
+        "pushedAt": "2026-12-01T03:39:28Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "solobat/steward": [
@@ -190397,6 +192861,14 @@
         "pushedAt": "2026-09-01T17:44:04Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 671,
+        "forks": 38,
+        "pushedAt": "2026-09-01T17:44:04Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "solobat/wordcard": [
@@ -191001,6 +193473,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 126,
+        "forks": 12,
+        "pushedAt": "2020-06-24T08:30:45Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 126,
         "forks": 12,
         "pushedAt": "2020-06-24T08:30:45Z",
@@ -192088,6 +194568,14 @@
         "pushedAt": "2026-01-02T05:06:20Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 162,
+        "forks": 6,
+        "pushedAt": "2026-01-02T05:06:20Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "spacetimee/sheas-cealer": [
@@ -192874,6 +195362,14 @@
         "pushedAt": "2025-07-01T03:15:10Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 525,
+        "forks": 43,
+        "pushedAt": "2025-07-01T03:15:10Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "spacetimee/vight-note": [
@@ -193478,6 +195974,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 21,
+        "forks": 1,
+        "pushedAt": "2022-05-11T07:46:45Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 21,
         "forks": 1,
         "pushedAt": "2022-05-11T07:46:45Z",
@@ -194092,6 +196596,14 @@
         "pushedAt": "2026-11-22T03:45:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3223,
+        "forks": 421,
+        "pushedAt": "2026-11-22T03:45:00Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "stardust1900/ashes_note": [
@@ -194696,6 +197208,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 1,
+        "pushedAt": "2026-11-19T09:20:51Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 1,
         "pushedAt": "2026-11-19T09:20:51Z",
@@ -195310,6 +197830,14 @@
         "pushedAt": "2026-11-11T12:35:58Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 345,
+        "forks": 50,
+        "pushedAt": "2026-11-11T12:35:58Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "steve-xmh/stevescratchc": [
@@ -195914,6 +198442,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 15,
+        "forks": 3,
+        "pushedAt": "2019-07-14T00:17:38Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 15,
         "forks": 3,
         "pushedAt": "2019-07-14T00:17:38Z",
@@ -196528,6 +199064,14 @@
         "pushedAt": "2026-08-04T11:17:55Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-08-04T11:17:55Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "study8677/readme.skill": [
@@ -197132,6 +199676,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 179,
+        "forks": 11,
+        "pushedAt": "2026-12-13T06:27:53Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 179,
         "forks": 11,
         "pushedAt": "2026-12-13T06:27:53Z",
@@ -197746,6 +200298,14 @@
         "pushedAt": "2026-11-30T03:15:33Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 15,
+        "forks": 1,
+        "pushedAt": "2026-11-30T03:15:33Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "sunmh207/site-guard": [
@@ -198350,6 +200910,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-08-17T08:35:47Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 0,
         "pushedAt": "2026-08-17T08:35:47Z",
@@ -198964,6 +201532,14 @@
         "pushedAt": "2024-07-05T10:29:50Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 53,
+        "forks": 4,
+        "pushedAt": "2024-07-05T10:29:50Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "sunrisepeak/dsvisual": [
@@ -199568,6 +202144,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 17,
+        "forks": 1,
+        "pushedAt": "2024-01-10T14:01:47Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 17,
         "forks": 1,
         "pushedAt": "2024-01-10T14:01:47Z",
@@ -200182,6 +202766,14 @@
         "pushedAt": "2024-03-25T10:42:26Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 83,
+        "forks": 5,
+        "pushedAt": "2024-03-25T10:42:26Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "sunxfancy/ssui": [
@@ -200786,6 +203378,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 35,
+        "forks": 5,
+        "pushedAt": "2026-12-12T00:52:59Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 35,
         "forks": 5,
         "pushedAt": "2026-12-12T00:52:59Z",
@@ -201400,6 +204000,14 @@
         "pushedAt": "2026-12-13T13:48:56Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 115963,
+        "forks": 15086,
+        "pushedAt": "2026-12-14T15:36:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "super-inspire/super-inspire-end": [
@@ -202004,6 +204612,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4165,
+        "forks": 290,
+        "pushedAt": "2024-03-12T06:42:40Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4165,
         "forks": 290,
         "pushedAt": "2024-03-12T06:42:40Z",
@@ -202618,6 +205234,14 @@
         "pushedAt": "2023-01-21T14:47:20Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2833,
+        "forks": 560,
+        "pushedAt": "2023-01-21T14:47:20Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "tangjindi/posteasy": [
@@ -203222,6 +205846,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-07-16T16:02:07Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-07-16T16:02:07Z",
@@ -203836,6 +206468,14 @@
         "pushedAt": "2026-12-13T03:04:25Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 11954,
+        "forks": 14579,
+        "pushedAt": "2026-12-14T08:58:38Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "tangshimin/mujing": [
@@ -204445,6 +207085,14 @@
         "pushedAt": "2025-12-02T14:31:12Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4982,
+        "forks": 356,
+        "pushedAt": "2025-12-02T14:31:12Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "tans/photo-mint": [
@@ -205049,6 +207697,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 29,
+        "forks": 1,
+        "pushedAt": "2024-02-25T13:31:42Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 29,
         "forks": 1,
         "pushedAt": "2024-02-25T13:31:42Z",
@@ -205663,6 +208319,14 @@
         "pushedAt": "2023-01-03T13:53:18Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 42,
+        "forks": 3,
+        "pushedAt": "2023-01-03T13:53:18Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "thanatosxingyu/terminal-bio": [
@@ -206267,6 +208931,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 1,
+        "pushedAt": "2026-07-20T08:04:45Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 1,
         "pushedAt": "2026-07-20T08:04:45Z",
@@ -206881,6 +209553,14 @@
         "pushedAt": "2023-01-06T08:17:27Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 9,
+        "forks": 3,
+        "pushedAt": "2023-01-06T08:17:27Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "timi-liuliang/echo": [
@@ -207485,6 +210165,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 996,
+        "forks": 124,
+        "pushedAt": "2026-09-16T16:36:28Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 996,
         "forks": 124,
         "pushedAt": "2026-09-16T16:36:28Z",
@@ -208099,6 +210787,14 @@
         "pushedAt": "2026-11-29T11:38:07Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 13,
+        "forks": 0,
+        "pushedAt": "2026-11-29T11:38:07Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "timwood0x10/omniscope-rs": [
@@ -208703,6 +211399,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-07-17T09:55:12Z",
+        "archived": true,
+        "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 6,
         "forks": 0,
         "pushedAt": "2026-07-17T09:55:12Z",
@@ -209317,6 +212021,14 @@
         "pushedAt": "2024-06-09T03:27:58Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 14278,
+        "forks": 2427,
+        "pushedAt": "2024-06-09T03:27:58Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "trzsz/trzsz": [
@@ -209921,6 +212633,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1463,
+        "forks": 65,
+        "pushedAt": "2026-12-06T01:09:37Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1463,
         "forks": 65,
         "pushedAt": "2026-12-06T01:09:37Z",
@@ -210535,6 +213255,14 @@
         "pushedAt": "2026-02-03T09:12:38Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 33,
+        "forks": 6,
+        "pushedAt": "2026-02-03T09:12:38Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "tw93/miaoyan": [
@@ -211140,6 +213868,14 @@
       {
         "date": "2026-12-13",
         "stars": 8886,
+        "forks": 533,
+        "pushedAt": "2026-12-13T09:01:01Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8888,
         "forks": 533,
         "pushedAt": "2026-12-13T09:01:01Z",
         "archived": false,
@@ -211753,6 +214489,14 @@
         "pushedAt": "2026-12-10T12:08:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 64449,
+        "forks": 13151,
+        "pushedAt": "2026-12-10T12:08:00Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "typeorm/typeorm": [
@@ -212362,6 +215106,14 @@
         "pushedAt": "2026-12-04T12:33:19Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 36702,
+        "forks": 6720,
+        "pushedAt": "2026-12-04T12:33:19Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ufo5260987423/scheme-langserver": [
@@ -212966,6 +215718,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 300,
+        "forks": 21,
+        "pushedAt": "2026-12-04T05:59:42Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 300,
         "forks": 21,
         "pushedAt": "2026-12-04T05:59:42Z",
@@ -213580,6 +216340,14 @@
         "pushedAt": "2026-12-13T07:05:06Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 40795,
+        "forks": 8813,
+        "pushedAt": "2026-12-13T07:05:06Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "upscayl/upscayl": [
@@ -214189,6 +216957,14 @@
         "pushedAt": "2026-12-12T07:26:03Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 54336,
+        "forks": 2909,
+        "pushedAt": "2026-12-14T12:52:25Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "usual2970/certimate": [
@@ -214793,6 +217569,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 17,
+        "forks": 0,
+        "pushedAt": "2025-06-22T02:34:20Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 17,
         "forks": 0,
         "pushedAt": "2025-06-22T02:34:20Z",
@@ -215407,6 +218191,14 @@
         "pushedAt": "2026-11-16T03:22:28Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 46899,
+        "forks": 8735,
+        "pushedAt": "2026-11-16T03:22:28Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "varletjs/varlet": [
@@ -216011,6 +218803,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 5340,
+        "forks": 618,
+        "pushedAt": "2026-12-11T08:54:34Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 5340,
         "forks": 618,
         "pushedAt": "2026-12-11T08:54:34Z",
@@ -216625,6 +219425,14 @@
         "pushedAt": "2026-10-20T08:47:52Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 114,
+        "forks": 25,
+        "pushedAt": "2026-10-20T08:47:52Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "ventupx/upx-cli": [
@@ -217229,6 +220037,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-01-29T03:32:40Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-01-29T03:32:40Z",
@@ -217843,6 +220659,14 @@
         "pushedAt": "2026-12-13T07:10:56Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4023,
+        "forks": 224,
+        "pushedAt": "2026-12-14T04:59:52Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "via007/bilibili-rag": [
@@ -218452,6 +221276,14 @@
         "pushedAt": "2026-09-27T10:31:01Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1375,
+        "forks": 102,
+        "pushedAt": "2026-09-27T10:31:01Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "videoroll/videoroll": [
@@ -219056,6 +221888,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 144,
+        "forks": 16,
+        "pushedAt": "2026-08-28T07:52:50Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 144,
         "forks": 16,
         "pushedAt": "2026-08-28T07:52:50Z",
@@ -219670,6 +222510,14 @@
         "pushedAt": "2026-11-21T08:06:02Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5049,
+        "forks": 214,
+        "pushedAt": "2026-11-21T08:06:02Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "vorojar/md-preview": [
@@ -220274,6 +223122,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 298,
+        "forks": 37,
+        "pushedAt": "2026-09-19T09:00:46Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 298,
         "forks": 37,
         "pushedAt": "2026-09-19T09:00:46Z",
@@ -220884,6 +223740,14 @@
       {
         "date": "2026-12-13",
         "stars": 22947,
+        "forks": 2088,
+        "pushedAt": "2026-11-05T06:10:43Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 22963,
         "forks": 2088,
         "pushedAt": "2026-11-05T06:10:43Z",
         "archived": false,
@@ -221786,6 +224650,14 @@
         "pushedAt": "2022-12-06T14:33:56Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 281,
+        "forks": 27,
+        "pushedAt": "2022-12-06T14:33:56Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "wasp-lang/open-saas": [
@@ -222395,6 +225267,14 @@
         "pushedAt": "2026-12-08T10:40:41Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 16587,
+        "forks": 2004,
+        "pushedAt": "2026-12-08T10:40:41Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "watanabechika/earwormdiary": [
@@ -222999,6 +225879,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 13,
+        "forks": 0,
+        "pushedAt": "2026-11-07T14:04:12Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 13,
         "forks": 0,
         "pushedAt": "2026-11-07T14:04:12Z",
@@ -223613,6 +226501,14 @@
         "pushedAt": "2026-12-13T03:54:46Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 227,
+        "forks": 38,
+        "pushedAt": "2026-12-14T03:14:10Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "weijunext/smart-excel-ai": [
@@ -224217,6 +227113,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1653,
+        "forks": 247,
+        "pushedAt": "2025-07-05T15:22:08Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1653,
         "forks": 247,
         "pushedAt": "2025-07-05T15:22:08Z",
@@ -224848,6 +227752,14 @@
         "pushedAt": "2021-11-03T18:33:28Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 374,
+        "forks": 29,
+        "pushedAt": "2021-11-03T18:33:28Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "work7z/laftools": [
@@ -225452,6 +228364,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 368,
+        "forks": 19,
+        "pushedAt": "2025-02-03T07:06:58Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 368,
         "forks": 19,
         "pushedAt": "2025-02-03T07:06:58Z",
@@ -226066,6 +228986,14 @@
         "pushedAt": "2026-12-13T04:21:58Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 169,
+        "forks": 49,
+        "pushedAt": "2026-12-14T12:16:48Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "wtechtec/berth": [
@@ -226670,6 +229598,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-08-20T06:26:24Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 5,
         "forks": 0,
         "pushedAt": "2026-08-20T06:26:24Z",
@@ -227284,6 +230220,14 @@
         "pushedAt": "2025-11-24T15:24:06Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 18,
+        "forks": 1,
+        "pushedAt": "2025-11-24T15:24:06Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "wujunwei928/edge-tts-go": [
@@ -227888,6 +230832,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 82,
+        "forks": 9,
+        "pushedAt": "2026-11-04T14:53:36Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 82,
         "forks": 9,
         "pushedAt": "2026-11-04T14:53:36Z",
@@ -228502,6 +231454,14 @@
         "pushedAt": "2026-11-08T05:47:55Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1118,
+        "forks": 292,
+        "pushedAt": "2026-11-08T05:47:55Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "wzj177/ecommerce-image-suite": [
@@ -229106,6 +232066,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 518,
+        "forks": 96,
+        "pushedAt": "2026-08-27T06:33:46Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 518,
         "forks": 96,
         "pushedAt": "2026-08-27T06:33:46Z",
@@ -229720,6 +232688,14 @@
         "pushedAt": "2026-11-06T06:58:26Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 34,
+        "forks": 15,
+        "pushedAt": "2026-11-06T06:58:26Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "xfseven7/novel-helper": [
@@ -230324,6 +233300,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 12,
+        "forks": 2,
+        "pushedAt": "2026-10-22T09:17:25Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 12,
         "forks": 2,
         "pushedAt": "2026-10-22T09:17:25Z",
@@ -230938,6 +233922,14 @@
         "pushedAt": "2020-07-23T13:39:39Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 527,
+        "forks": 106,
+        "pushedAt": "2020-07-23T13:39:39Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "xiao-zaiyi/illa-helper": [
@@ -231547,6 +234539,14 @@
         "pushedAt": "2026-07-02T09:03:20Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2920,
+        "forks": 166,
+        "pushedAt": "2026-07-02T09:03:20Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "xiaopujun/light-chaser": [
@@ -232151,6 +235151,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 876,
+        "forks": 130,
+        "pushedAt": "2026-12-12T02:09:45Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 876,
         "forks": 130,
         "pushedAt": "2026-12-12T02:09:45Z",
@@ -232902,6 +235910,14 @@
         "pushedAt": "2026-04-03T02:35:10Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 159,
+        "forks": 19,
+        "pushedAt": "2026-04-03T02:35:10Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "xjh22222228/boomb": [
@@ -233506,6 +236522,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 336,
+        "forks": 51,
+        "pushedAt": "2025-05-31T14:04:45Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 336,
         "forks": 51,
         "pushedAt": "2025-05-31T14:04:45Z",
@@ -234120,6 +237144,14 @@
         "pushedAt": "2024-02-29T02:41:57Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 31,
+        "forks": 3,
+        "pushedAt": "2024-02-29T02:41:57Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "xnx3/templatespider": [
@@ -234725,6 +237757,14 @@
       {
         "date": "2026-12-13",
         "stars": 987,
+        "forks": 194,
+        "pushedAt": "2026-12-12T03:41:32Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 986,
         "forks": 194,
         "pushedAt": "2026-12-12T03:41:32Z",
         "archived": false,
@@ -235338,6 +238378,14 @@
         "pushedAt": "2026-12-12T03:28:28Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3145,
+        "forks": 487,
+        "pushedAt": "2026-12-14T03:01:59Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "xnx3/wangmarket": [
@@ -235947,6 +238995,14 @@
         "pushedAt": "2026-12-13T06:38:03Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 354,
+        "forks": 108,
+        "pushedAt": "2026-12-14T12:49:04Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "xsong1205/nocturn": [
@@ -236551,6 +239607,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11,
+        "forks": 2,
+        "pushedAt": "2026-12-13T02:24:36Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11,
         "forks": 2,
         "pushedAt": "2026-12-13T02:24:36Z",
@@ -237165,6 +240229,14 @@
         "pushedAt": "2026-10-29T00:12:23Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 92,
+        "forks": 7,
+        "pushedAt": "2026-10-29T00:12:23Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "xtthaop/zxnote-web": [
@@ -237769,6 +240841,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 5,
+        "forks": 1,
+        "pushedAt": "2026-01-25T02:42:06Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 5,
         "forks": 1,
         "pushedAt": "2026-01-25T02:42:06Z",
@@ -238560,6 +241640,14 @@
         "pushedAt": "2026-03-12T09:28:02Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-03-12T09:28:02Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "xxdz-official/bililike-counter": [
@@ -239164,6 +242252,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2025-10-24T10:50:44Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2025-10-24T10:50:44Z",
@@ -239778,6 +242874,14 @@
         "pushedAt": "2026-07-29T15:05:09Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 15,
+        "forks": 3,
+        "pushedAt": "2026-07-29T15:05:09Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "xxdz-official/xxdz-itoc": [
@@ -240382,6 +243486,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 20,
+        "forks": 0,
+        "pushedAt": "2026-12-10T15:17:40Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 20,
         "forks": 0,
         "pushedAt": "2026-12-10T15:17:40Z",
@@ -240996,6 +244108,14 @@
         "pushedAt": "2024-06-17T07:23:20Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 9,
+        "forks": 0,
+        "pushedAt": "2024-06-17T07:23:20Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "yelluo/12points": [
@@ -241600,6 +244720,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 2,
+        "pushedAt": "2022-07-27T03:00:34Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 2,
         "pushedAt": "2022-07-27T03:00:34Z",
@@ -242214,6 +245342,14 @@
         "pushedAt": "2026-12-12T08:00:12Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6475,
+        "forks": 889,
+        "pushedAt": "2026-12-14T06:10:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "youwen21/flybird-m3u8downloader": [
@@ -242818,6 +245954,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 7,
+        "forks": 0,
+        "pushedAt": "2024-08-20T02:55:14Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 7,
         "forks": 0,
         "pushedAt": "2024-08-20T02:55:14Z",
@@ -243432,6 +246576,14 @@
         "pushedAt": "2026-12-13T13:19:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1419,
+        "forks": 226,
+        "pushedAt": "2026-12-14T10:55:36Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "yu-core/swashbucklerdiary": [
@@ -244036,6 +247188,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1661,
+        "forks": 155,
+        "pushedAt": "2026-12-10T03:36:12Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1661,
         "forks": 155,
         "pushedAt": "2026-12-10T03:36:12Z",
@@ -244650,6 +247810,14 @@
         "pushedAt": "2026-04-30T06:01:14Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 22,
+        "forks": 0,
+        "pushedAt": "2026-04-30T06:01:14Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "yv1ing/mollyaudit": [
@@ -245254,6 +248422,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2025-11-01T03:59:38Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 0,
         "pushedAt": "2025-11-01T03:59:38Z",
@@ -245868,6 +249044,14 @@
         "pushedAt": "2025-11-01T03:56:47Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2025-11-01T03:56:47Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "ywwhack/aidou-electron": [
@@ -246472,6 +249656,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 183,
+        "forks": 22,
+        "pushedAt": "2018-03-23T08:43:50Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 183,
         "forks": 22,
         "pushedAt": "2018-03-23T08:43:50Z",
@@ -247086,6 +250278,14 @@
         "pushedAt": "2026-11-01T12:57:57Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 739,
+        "forks": 82,
+        "pushedAt": "2026-11-01T12:57:57Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "zcf0508/autocut-client": [
@@ -247690,6 +250890,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 340,
+        "forks": 28,
+        "pushedAt": "2024-10-23T07:09:29Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 340,
         "forks": 28,
         "pushedAt": "2024-10-23T07:09:29Z",
@@ -248304,6 +251512,14 @@
         "pushedAt": "2026-12-11T11:48:34Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 65,
+        "forks": 5,
+        "pushedAt": "2026-12-14T10:29:40Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zeweihan/aiworkdeck": [
@@ -248913,6 +252129,14 @@
         "pushedAt": "2026-12-13T13:12:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 200,
+        "forks": 32,
+        "pushedAt": "2026-12-13T16:40:47Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zhangdi168/vitepresssimple": [
@@ -249519,6 +252743,14 @@
         "date": "2026-12-13",
         "stars": 228,
         "forks": 15,
+        "pushedAt": "2025-06-23T10:38:02Z",
+        "archived": false,
+        "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 227,
+        "forks": 14,
         "pushedAt": "2025-06-23T10:38:02Z",
         "archived": false,
         "activity": "inactive-year"
@@ -250131,6 +253363,14 @@
         "pushedAt": "2021-11-06T12:09:28Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2313,
+        "forks": 222,
+        "pushedAt": "2021-11-06T12:09:28Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "zhaoolee/chromeappheroes": [
@@ -250737,6 +253977,14 @@
         "date": "2026-12-13",
         "stars": 25975,
         "forks": 2633,
+        "pushedAt": "2026-10-06T03:55:27Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 25976,
+        "forks": 2632,
         "pushedAt": "2026-10-06T03:55:27Z",
         "archived": false,
         "activity": "active-90"
@@ -251815,6 +255063,14 @@
         "pushedAt": "2026-12-13T13:27:32Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 987,
+        "forks": 130,
+        "pushedAt": "2026-12-14T14:22:42Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zhtyyx/ioe": [
@@ -252545,6 +255801,14 @@
         "pushedAt": "2017-04-28T10:17:43Z",
         "archived": true,
         "activity": "archived"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 89,
+        "forks": 9,
+        "pushedAt": "2017-04-28T10:17:43Z",
+        "archived": true,
+        "activity": "archived"
       }
     ],
     "zhuozhuocrayon/throttled-py": [
@@ -253149,6 +256413,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 655,
+        "forks": 37,
+        "pushedAt": "2026-11-19T08:16:44Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 655,
         "forks": 37,
         "pushedAt": "2026-11-19T08:16:44Z",
@@ -253763,6 +257035,14 @@
         "pushedAt": "2026-07-12T18:08:52Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 7,
+        "forks": 1,
+        "pushedAt": "2026-07-12T18:08:52Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "zinglix/sillage": [
@@ -254367,6 +257647,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 17,
+        "forks": 1,
+        "pushedAt": "2026-12-01T14:02:27Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 17,
         "forks": 1,
         "pushedAt": "2026-12-01T14:02:27Z",
@@ -254981,6 +258269,14 @@
         "pushedAt": "2021-09-09T08:03:53Z",
         "archived": false,
         "activity": "inactive-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 74,
+        "forks": 11,
+        "pushedAt": "2021-09-09T08:03:53Z",
+        "archived": false,
+        "activity": "inactive-year"
       }
     ],
     "zsxh1990/pr-genius": [
@@ -255585,6 +258881,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 3,
+        "pushedAt": "2026-11-30T06:07:16Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 3,
         "pushedAt": "2026-11-30T06:07:16Z",
@@ -256199,6 +259503,14 @@
         "pushedAt": "2026-12-13T13:25:00Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1372,
+        "forks": 110,
+        "pushedAt": "2026-12-14T03:15:54Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mebtte/cicada": [
@@ -256798,6 +260110,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1115,
+        "forks": 79,
+        "pushedAt": "2026-12-09T14:59:32Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1115,
         "forks": 79,
         "pushedAt": "2026-12-09T14:59:32Z",
@@ -257407,6 +260727,14 @@
         "pushedAt": "2026-12-04T12:06:57Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-12-04T12:06:57Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "hzy7003-bit/privacyhub-android-preview": [
@@ -258006,6 +261334,14 @@
         "pushedAt": "2026-11-14T10:56:20Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-11-14T10:56:20Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "ylv01/windowdocktool-windows-window-docking-picture-in-picture-helper": [
@@ -258605,6 +261941,14 @@
         "pushedAt": "2026-08-07T05:51:19Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 1,
+        "pushedAt": "2026-08-07T05:51:19Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "1c7/max-usage": [
@@ -259194,6 +262538,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-09-23T03:18:16Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 6,
         "forks": 0,
         "pushedAt": "2026-09-23T03:18:16Z",
@@ -259793,6 +263145,14 @@
         "pushedAt": "2026-11-25T16:28:44Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 20,
+        "forks": 0,
+        "pushedAt": "2026-11-25T16:28:44Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "aks-666888/local-work-console": [
@@ -260382,6 +263742,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-10-12T03:44:05Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-10-12T03:44:05Z",
@@ -260981,6 +264349,14 @@
         "pushedAt": "2026-11-04T09:18:38Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 401,
+        "forks": 60,
+        "pushedAt": "2026-11-04T09:18:38Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "brycetlm/codex-asset-forge": [
@@ -261570,6 +264946,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-08-09T14:22:59Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-08-09T14:22:59Z",
@@ -262169,6 +265553,14 @@
         "pushedAt": "2026-08-28T11:25:29Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-08-28T11:25:29Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "claubloom/kindly-web": [
@@ -262758,6 +266150,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 23,
+        "forks": 1,
+        "pushedAt": "2026-08-12T15:48:19Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 23,
         "forks": 1,
         "pushedAt": "2026-08-12T15:48:19Z",
@@ -263357,6 +266757,14 @@
         "pushedAt": "2026-10-01T09:18:56Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1311,
+        "forks": 192,
+        "pushedAt": "2026-10-01T09:18:56Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "ctkqiang/authgate": [
@@ -263946,6 +267354,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-06-22T03:50:32Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-06-22T03:50:32Z",
@@ -264545,6 +267961,14 @@
         "pushedAt": "2026-07-03T04:57:35Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-07-03T04:57:35Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "ctkqiang/awsgatekeeper": [
@@ -265134,6 +268558,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-06-12T06:45:58Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-06-12T06:45:58Z",
@@ -265733,6 +269165,14 @@
         "pushedAt": "2026-07-22T03:11:49Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-07-22T03:11:49Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "ctkqiang/exploitdb": [
@@ -266322,6 +269762,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 19,
+        "forks": 2,
+        "pushedAt": "2026-11-15T03:46:37Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 19,
         "forks": 2,
         "pushedAt": "2026-11-15T03:46:37Z",
@@ -266921,6 +270369,14 @@
         "pushedAt": "2026-07-12T10:46:58Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 1,
+        "pushedAt": "2026-07-12T10:46:58Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "ctkqiang/lqz": [
@@ -267510,6 +270966,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 125,
+        "forks": 27,
+        "pushedAt": "2026-11-15T13:39:07Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 125,
         "forks": 27,
         "pushedAt": "2026-11-15T13:39:07Z",
@@ -268109,6 +271573,14 @@
         "pushedAt": "2026-12-03T16:28:22Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 29,
+        "forks": 1,
+        "pushedAt": "2026-12-03T16:28:22Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ctkqiang/nezhacybermcp": [
@@ -268698,6 +272170,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-07-07T12:56:38Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-07-07T12:56:38Z",
@@ -269297,6 +272777,14 @@
         "pushedAt": "2026-08-10T07:28:21Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 2,
+        "pushedAt": "2026-08-10T07:28:21Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "eternal-wanderer-vegetable/stella_project": [
@@ -269889,6 +273377,14 @@
         "stars": 10,
         "forks": 3,
         "pushedAt": "2026-12-07T01:59:47Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 10,
+        "forks": 3,
+        "pushedAt": "2026-12-14T01:57:29Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -270485,6 +273981,14 @@
         "pushedAt": "2026-12-13T02:00:46Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 850,
+        "forks": 172,
+        "pushedAt": "2026-12-13T02:00:46Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "iamcorey/wake": [
@@ -271074,6 +274578,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1622,
+        "forks": 120,
+        "pushedAt": "2026-11-25T02:18:36Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1622,
         "forks": 120,
         "pushedAt": "2026-11-25T02:18:36Z",
@@ -271673,6 +275185,14 @@
         "pushedAt": "2026-08-14T01:08:00Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-08-14T01:08:00Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "jiangmuran/vibepanel": [
@@ -272267,6 +275787,14 @@
         "pushedAt": "2026-12-11T13:43:05Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 368,
+        "forks": 29,
+        "pushedAt": "2026-12-14T08:12:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "jnmetacode/engram": [
@@ -272856,6 +276384,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 9,
+        "forks": 2,
+        "pushedAt": "2026-09-10T00:30:48Z",
+        "archived": false,
+        "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 9,
         "forks": 2,
         "pushedAt": "2026-09-10T00:30:48Z",
@@ -273455,6 +276991,14 @@
         "pushedAt": "2026-09-10T00:30:51Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 4,
+        "pushedAt": "2026-09-10T00:30:51Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "jnmetacode/tracelet": [
@@ -274044,6 +277588,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 2,
+        "pushedAt": "2026-09-21T09:03:17Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 2,
         "pushedAt": "2026-09-21T09:03:17Z",
@@ -274643,6 +278195,14 @@
         "pushedAt": "2026-10-19T08:30:31Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-10-19T08:30:31Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "leexunhuan743/syncclipboardcfserver": [
@@ -275232,6 +278792,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 9,
+        "forks": 5,
+        "pushedAt": "2026-12-04T03:37:27Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 9,
         "forks": 5,
         "pushedAt": "2026-12-04T03:37:27Z",
@@ -275831,6 +279399,14 @@
         "pushedAt": "2026-08-27T07:11:39Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-08-27T07:11:39Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "moresyl/dsh-studio": [
@@ -276420,6 +279996,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 135,
+        "forks": 7,
+        "pushedAt": "2026-10-05T23:01:29Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 135,
         "forks": 7,
         "pushedAt": "2026-10-05T23:01:29Z",
@@ -277019,6 +280603,14 @@
         "pushedAt": "2026-11-04T13:45:55Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 30,
+        "forks": 2,
+        "pushedAt": "2026-11-04T13:45:55Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "muzimu217/deliverkit": [
@@ -277611,6 +281203,14 @@
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-12-07T09:15:03Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-14T15:02:03Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -278241,6 +281841,14 @@
         "pushedAt": "2026-12-07T05:30:41Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 184,
+        "forks": 18,
+        "pushedAt": "2026-12-07T05:30:41Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "socai-io/jev-social": [
@@ -278831,6 +282439,14 @@
       {
         "date": "2026-12-13",
         "stars": 246,
+        "forks": 44,
+        "pushedAt": "2026-12-01T20:38:55Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 247,
         "forks": 44,
         "pushedAt": "2026-12-01T20:38:55Z",
         "archived": false,
@@ -279429,6 +283045,14 @@
         "pushedAt": "2026-09-17T06:54:22Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-09-17T06:54:22Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "wangxiaosu/grok-canvas": [
@@ -280018,6 +283642,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 3,
+        "forks": 1,
+        "pushedAt": "2026-09-19T05:21:32Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 3,
         "forks": 1,
         "pushedAt": "2026-09-19T05:21:32Z",
@@ -280867,6 +284499,14 @@
         "pushedAt": "2026-12-08T13:55:57Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-12-08T13:55:57Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zhiqingchen/runwhale": [
@@ -281456,6 +285096,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11,
+        "forks": 2,
+        "pushedAt": "2026-12-12T19:24:25Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11,
         "forks": 2,
         "pushedAt": "2026-12-12T19:24:25Z",
@@ -282055,6 +285703,14 @@
         "pushedAt": "2026-12-02T01:27:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 18,
+        "forks": 4,
+        "pushedAt": "2026-12-02T01:27:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zibo-chen/subnetdesk": [
@@ -282649,6 +286305,14 @@
         "pushedAt": "2026-12-09T15:53:34Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 872,
+        "forks": 97,
+        "pushedAt": "2026-12-09T15:53:34Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "finderchangchang/brewreel": [
@@ -283231,6 +286895,14 @@
       {
         "date": "2026-12-13",
         "stars": 200,
+        "forks": 23,
+        "pushedAt": "2026-10-12T08:15:06Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 201,
         "forks": 23,
         "pushedAt": "2026-10-12T08:15:06Z",
         "archived": false,
@@ -283821,6 +287493,14 @@
         "pushedAt": "2026-12-07T01:35:13Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 50,
+        "forks": 6,
+        "pushedAt": "2026-12-14T01:37:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "sdyuyouth/agenthop": [
@@ -284407,6 +288087,14 @@
         "pushedAt": "2026-10-17T01:45:00Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 8,
+        "forks": 1,
+        "pushedAt": "2026-10-17T01:45:00Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "amethystinealpaca/speech-wingman": [
@@ -284964,6 +288652,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 1,
+        "pushedAt": "2026-11-05T07:10:12Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 1,
         "pushedAt": "2026-11-05T07:10:12Z",
@@ -285531,6 +289227,14 @@
         "pushedAt": "2026-12-10T13:51:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3877,
+        "forks": 189,
+        "pushedAt": "2026-12-10T13:51:37Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "oisano11/relay-tower": [
@@ -286088,6 +289792,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 12,
+        "forks": 0,
+        "pushedAt": "2026-11-28T02:21:23Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 12,
         "forks": 0,
         "pushedAt": "2026-11-28T02:21:23Z",
@@ -286655,6 +290367,14 @@
         "pushedAt": "2026-10-07T01:10:12Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 14,
+        "forks": 0,
+        "pushedAt": "2026-10-07T01:10:12Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "jaychouchannel/astrolabe": [
@@ -287204,6 +290924,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-10-08T01:48:05Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-10-08T01:48:05Z",
@@ -287763,6 +291491,14 @@
         "pushedAt": "2026-12-06T06:03:01Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-12-06T06:03:01Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "pennyjoly/nuxtpro": [
@@ -288277,6 +292013,14 @@
         "pushedAt": "2026-06-28T09:51:09Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 122,
+        "forks": 26,
+        "pushedAt": "2026-06-28T09:51:09Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "coffeecoproject/layermap": [
@@ -288770,6 +292514,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 11,
+        "forks": 2,
+        "pushedAt": "2026-12-06T12:13:42Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 11,
         "forks": 2,
         "pushedAt": "2026-12-06T12:13:42Z",
@@ -289273,6 +293025,14 @@
         "pushedAt": "2026-11-22T10:57:08Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 42,
+        "forks": 4,
+        "pushedAt": "2026-11-22T10:57:08Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "gptzzz/openai-compatible-checker": [
@@ -289766,6 +293526,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-10-22T09:59:41Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-10-22T09:59:41Z",
@@ -290269,6 +294037,14 @@
         "pushedAt": "2026-11-05T08:57:58Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-11-05T08:57:58Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "huangy7/outline-skill": [
@@ -290762,6 +294538,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-10-24T07:45:38Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 6,
         "forks": 0,
         "pushedAt": "2026-10-24T07:45:38Z",
@@ -291265,6 +295049,14 @@
         "pushedAt": "2026-12-13T06:17:45Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2747,
+        "forks": 333,
+        "pushedAt": "2026-12-14T10:22:27Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "ls-open/md-to-word": [
@@ -291763,6 +295555,14 @@
         "pushedAt": "2026-12-13T13:26:34Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 20,
+        "forks": 1,
+        "pushedAt": "2026-12-14T11:23:18Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "marchbeta2087/mengxi-llm-chat": [
@@ -292256,6 +296056,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-08T15:55:39Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-12-08T15:55:39Z",
@@ -292759,6 +296567,14 @@
         "pushedAt": "2026-10-12T10:28:09Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-10-12T10:28:09Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "masakaai/jet-browser": [
@@ -293252,6 +297068,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 1,
+        "pushedAt": "2026-10-12T02:03:34Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 1,
         "pushedAt": "2026-10-12T02:03:34Z",
@@ -293755,6 +297579,14 @@
         "pushedAt": "2026-12-09T11:44:41Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 629,
+        "forks": 74,
+        "pushedAt": "2026-12-14T12:54:20Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "shaguocgl/buff-term": [
@@ -294251,6 +298083,14 @@
         "stars": 26,
         "forks": 1,
         "pushedAt": "2026-12-11T10:52:25Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 26,
+        "forks": 1,
+        "pushedAt": "2026-12-14T08:53:28Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -294751,6 +298591,14 @@
         "pushedAt": "2026-11-20T08:52:49Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-12-14T03:08:20Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zhongquinnking/caishi": [
@@ -295244,6 +299092,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 5,
+        "forks": 1,
+        "pushedAt": "2026-11-11T04:48:31Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 5,
         "forks": 1,
         "pushedAt": "2026-11-11T04:48:31Z",
@@ -295747,6 +299603,14 @@
         "pushedAt": "2026-10-18T07:18:14Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-10-18T07:18:14Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "zhongquinnking/yesong": [
@@ -296240,6 +300104,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-11-18T12:19:51Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-11-18T12:19:51Z",
@@ -296743,6 +300615,14 @@
         "pushedAt": "2026-10-18T08:49:33Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-10-18T08:49:33Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "hen9xin/pan-transfer-bot": [
@@ -297225,6 +301105,14 @@
         "pushedAt": "2026-10-15T14:27:06Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-10-15T14:27:06Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "2104178150-ai/megaphone": [
@@ -297662,6 +301550,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-12-12T09:35:16Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 6,
         "forks": 0,
         "pushedAt": "2026-12-12T09:35:16Z",
@@ -298109,6 +302005,14 @@
         "pushedAt": "2026-12-07T09:58:10Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 55,
+        "forks": 4,
+        "pushedAt": "2026-12-07T09:58:10Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "caseycaca/codex-token-bar": [
@@ -298546,6 +302450,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-10-22T07:54:23Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 1,
         "forks": 0,
         "pushedAt": "2026-10-22T07:54:23Z",
@@ -298993,6 +302905,14 @@
         "pushedAt": "2026-11-29T08:43:17Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 2,
+        "pushedAt": "2026-11-29T08:43:17Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "hezhenghui7338/lumina": [
@@ -299435,6 +303355,14 @@
         "pushedAt": "2026-11-14T04:49:50Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-11-14T04:49:50Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "kuxiaowo/ac-forza-telemetry-bridge": [
@@ -299872,6 +303800,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-10-24T11:17:38Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-10-24T11:17:38Z",
@@ -300319,6 +304255,14 @@
         "pushedAt": "2026-08-14T12:20:13Z",
         "archived": false,
         "activity": "active-year"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 82,
+        "forks": 6,
+        "pushedAt": "2026-08-14T12:20:13Z",
+        "archived": false,
+        "activity": "active-year"
       }
     ],
     "kuxiaowo/ksa-chinese": [
@@ -300756,6 +304700,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 1,
+        "pushedAt": "2026-12-13T14:05:42Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 1,
         "pushedAt": "2026-12-13T14:05:42Z",
@@ -301637,6 +305589,14 @@
         "pushedAt": "2026-10-15T03:15:51Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-10-15T03:15:51Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "ls-open/claude-tuner": [
@@ -302074,6 +306034,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-11-22T15:01:28Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-11-22T15:01:28Z",
@@ -302521,6 +306489,14 @@
         "pushedAt": "2026-10-28T09:45:36Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 18,
+        "forks": 2,
+        "pushedAt": "2026-10-28T09:45:36Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "nebutra/nebutra-sailor": [
@@ -302961,6 +306937,14 @@
         "stars": 5,
         "forks": 3,
         "pushedAt": "2026-12-07T09:59:43Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 5,
+        "forks": 3,
+        "pushedAt": "2026-12-14T09:46:03Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -303405,6 +307389,14 @@
         "pushedAt": "2026-12-13T06:26:29Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 63,
+        "forks": 8,
+        "pushedAt": "2026-12-14T09:13:11Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "poxenstudio/mybooks": [
@@ -303847,6 +307839,14 @@
         "pushedAt": "2026-12-13T13:42:32Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 280,
+        "forks": 32,
+        "pushedAt": "2026-12-14T14:38:23Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "poxenstudio/mydict": [
@@ -304285,6 +308285,14 @@
       {
         "date": "2026-12-13",
         "stars": 23,
+        "forks": 2,
+        "pushedAt": "2026-11-15T07:49:13Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 24,
         "forks": 2,
         "pushedAt": "2026-11-15T07:49:13Z",
         "archived": false,
@@ -304731,6 +308739,14 @@
         "pushedAt": "2026-12-12T02:12:04Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 10,
+        "forks": 1,
+        "pushedAt": "2026-12-12T02:12:04Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "poxenstudio/myreader": [
@@ -305173,6 +309189,14 @@
         "pushedAt": "2026-12-13T00:02:37Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 67,
+        "forks": 7,
+        "pushedAt": "2026-12-14T14:46:35Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "strzhao/ai-todo": [
@@ -305610,6 +309634,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 7,
+        "forks": 2,
+        "pushedAt": "2026-10-12T14:02:47Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 7,
         "forks": 2,
         "pushedAt": "2026-10-12T14:02:47Z",
@@ -306057,6 +310089,14 @@
         "pushedAt": "2026-11-27T01:03:24Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-11-27T01:03:24Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "tumingke0/layoutkeeper": [
@@ -306494,6 +310534,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 39,
+        "forks": 5,
+        "pushedAt": "2026-12-01T12:33:15Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 39,
         "forks": 5,
         "pushedAt": "2026-12-01T12:33:15Z",
@@ -306941,6 +310989,14 @@
         "pushedAt": "2026-12-12T19:44:36Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 209,
+        "forks": 21,
+        "pushedAt": "2026-12-12T19:44:36Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "zhoujungis/nanobrowser": [
@@ -307383,6 +311439,14 @@
         "pushedAt": "2026-11-06T02:08:05Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 3,
+        "forks": 1,
+        "pushedAt": "2026-11-06T02:08:05Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "anichikage/open-resume": [
@@ -307764,6 +311828,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 25,
+        "forks": 2,
+        "pushedAt": "2026-11-11T10:08:36Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 25,
         "forks": 2,
         "pushedAt": "2026-11-11T10:08:36Z",
@@ -308155,6 +312227,14 @@
         "pushedAt": "2026-12-03T08:40:09Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-12-03T08:40:09Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "chenlz22550/watchdog": [
@@ -308536,6 +312616,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 4,
+        "forks": 0,
+        "pushedAt": "2026-10-22T08:35:26Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 4,
         "forks": 0,
         "pushedAt": "2026-10-22T08:35:26Z",
@@ -308927,6 +313015,14 @@
         "pushedAt": "2026-10-25T16:49:03Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-10-25T16:49:03Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "lexianlix/manxia": [
@@ -309313,6 +313409,14 @@
         "pushedAt": "2026-12-12T05:58:03Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 29,
+        "forks": 2,
+        "pushedAt": "2026-12-14T12:03:51Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "masterball-w/ai-balance-master": [
@@ -309694,6 +313798,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-10-19T07:05:03Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-10-19T07:05:03Z",
@@ -310085,6 +314197,14 @@
         "pushedAt": "2026-10-24T04:02:19Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-10-24T04:02:19Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "yezi-fak/mclqe": [
@@ -310471,6 +314591,14 @@
         "pushedAt": "2026-10-25T04:34:16Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-10-25T04:34:16Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "chenmozhe008/qingo": [
@@ -310796,6 +314924,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 12,
+        "forks": 0,
+        "pushedAt": "2026-12-13T06:31:22Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 12,
         "forks": 0,
         "pushedAt": "2026-12-13T06:31:22Z",
@@ -311131,6 +315267,14 @@
         "pushedAt": "2026-12-13T10:04:59Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 82,
+        "forks": 12,
+        "pushedAt": "2026-12-13T10:04:59Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "dreamofxm/diskwise": [
@@ -311461,6 +315605,14 @@
         "pushedAt": "2026-12-12T14:24:38Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 37,
+        "forks": 2,
+        "pushedAt": "2026-12-12T14:24:38Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "geeklinkdev/jev-subtitle-translator": [
@@ -311786,6 +315938,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 10,
+        "forks": 0,
+        "pushedAt": "2026-10-31T15:06:29Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 10,
         "forks": 0,
         "pushedAt": "2026-10-31T15:06:29Z",
@@ -312121,6 +316281,14 @@
         "pushedAt": "2026-12-11T16:03:14Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 69,
+        "forks": 11,
+        "pushedAt": "2026-12-14T13:03:30Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "mozzie49/polish-proof": [
@@ -312446,6 +316614,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-10-23T14:04:35Z",
+        "archived": false,
+        "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 2,
         "forks": 0,
         "pushedAt": "2026-10-23T14:04:35Z",
@@ -312781,6 +316957,14 @@
         "pushedAt": "2026-12-07T12:08:50Z",
         "archived": false,
         "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-12-07T12:08:50Z",
+        "archived": false,
+        "activity": "active-30"
       }
     ],
     "pydaxing/shiyuan": [
@@ -313111,6 +317295,14 @@
         "pushedAt": "2026-11-10T11:34:15Z",
         "archived": false,
         "activity": "active-90"
+      },
+      {
+        "date": "2026-12-14",
+        "stars": 18,
+        "forks": 4,
+        "pushedAt": "2026-11-10T11:34:15Z",
+        "archived": false,
+        "activity": "active-90"
       }
     ],
     "rowink/irisanalytics": [
@@ -313436,6 +317628,14 @@
       },
       {
         "date": "2026-12-13",
+        "stars": 20,
+        "forks": 6,
+        "pushedAt": "2026-12-06T03:25:06Z",
+        "archived": false,
+        "activity": "active-30"
+      },
+      {
+        "date": "2026-12-14",
         "stars": 20,
         "forks": 6,
         "pushedAt": "2026-12-06T03:25:06Z",
