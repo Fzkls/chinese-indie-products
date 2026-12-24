@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    {
+      "currentUrl": "https://github.com/charliewwdev/OpenMontage",
+      "identityUrl": "https://openmontage.dtok.io",
+      "evidence": "Same developer and product; the earlier listing linked the GitHub repository and the current listing links the former product website."
+    },
+    {
+      "currentUrl": "https://kuakuakua.com/tools/pricing-calculator/",
+      "identityUrl": "https://kuakuakua.com/pricing-calculator/",
+      "evidence": "Same developer, name, domain and identical description; only the URL path changed."
+    },
+    {
+      "currentUrl": "https://beav.pro/",
+      "identityUrl": "https://github.com/Jamailar/Beav",
+      "evidence": "Same developer, name and identical description; both listings link the same GitHub README."
+    },
+    {
+      "currentUrl": "https://apps.apple.com/us/app/id1590992377",
+      "identityUrl": "https://apps.apple.com/cn/app/id1590992377",
+      "evidence": "Same developer, name and Apple App Store numeric ID; storefront changed from China to US."
+    }
+  ]
+}

@@ -128,9 +128,9 @@ function sourceIdentity(source) {
   return [source.repository, source.sourceFile, source.sourceLine].join('|')
 }
 
-function recordIdentity(record, dataset) {
+function recordIdentity(record, dataset, aliases = new Map()) {
   const url = canonicalizeUrl(record.productUrl || record.toolUrl)
-  if (url) return `${dataset}|url|${url}`
+  if (url) return `${dataset}|url|${aliases.get(url) || url}`
   const name = normalizeSpaces(record.productName || record.toolName).toLowerCase()
   const developer = normalizeSpaces(record.developerName || '').toLowerCase()
   return `${dataset}|name|${name}|${developer}`
@@ -352,18 +352,20 @@ function mergeDuplicate(existing, duplicate, dataset) {
 export function mergeAndDedupe(parsedSources, options = {}) {
   const dataset = options.dataset || 'products'
   const seen = new Map()
+  const aliases = dataset === 'products' ? options.aliases : undefined
   const warnings = []
 
   for (const source of parsedSources) {
     warnings.push(...source.warnings)
     for (const record of source.records) {
-      const key = recordIdentity(record, dataset)
+      const key = recordIdentity(record, dataset, aliases)
+      const id = createHash('sha1').update(key).digest('hex').slice(0, 14)
       if (!seen.has(key)) {
-        seen.set(key, record)
+        seen.set(key, { ...record, id })
       } else {
         const kept = seen.get(key)
         const merged = mergeDuplicate(kept, record, dataset)
-        merged.id = createId(merged, dataset)
+        merged.id = id
         seen.set(key, merged)
         warnings.push({
           code: 'duplicate-record', dataset, keptId: kept.id, duplicateId: record.id,

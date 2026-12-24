@@ -112,7 +112,7 @@ GitHub 历史数据从 IndieBase CN 开始观察项目之后才会积累，**不
 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 独立开发者产品主数据 |
 | `.github/pages/README-Programmer-Edition.md` | 程序员 / 开发者工具 |
 | `.github/pages/README-Game.md` | 游戏产品 |
-| `.github/pages/README-Archive.md` | 2018–2024 历史归档 |
+| `.github/pages/README-Earlier-Projects.md` | 2018–2026 历史分册（持续更新，必需数据源） |
 | [XiaomingX/1000-chinese-independent-developer-plus](https://github.com/XiaomingX/1000-chinese-independent-developer-plus) | 补充独立产品 |
 | [yaolifeng0629/Awesome-independent-tools](https://github.com/yaolifeng0629/Awesome-independent-tools) | 独立开发相关工具资源 |
 
@@ -131,7 +131,7 @@ GitHub 历史数据从 IndieBase CN 开始观察项目之后才会积累，**不
       ↓
 检查来源是否正常
       ↓
-清理失效分类记录
+报告失效分类记录（保留人工复核）
       ↓
 重新分类
       ↓
@@ -242,7 +242,7 @@ npm run verify
 | `npm run sync:github` | 更新 GitHub 仓库数据和历史快照 |
 | `npm run refresh:data` | 一次完成完整数据刷新 |
 | `npm run taxonomy:doctor` | 检查失效的人工分类记录 |
-| `npm run taxonomy:prune` | 清理失效人工分类记录 |
+| `npm run taxonomy:prune` | 人工确认后显式报告失效分类记录（保留人工复核）（自动刷新只报告，不删除） |
 | `npm test` | 跑自动测试 |
 | `npm run verify` | 完整校验并构建网站 |
 

@@ -15,7 +15,7 @@
     "verify": "npm run test && npm run check:js && npm run sync:taxonomy && npm run check:data && npm run check:taxonomy && npm run build",
     "taxonomy:doctor": "node scripts/taxonomy-maintenance.mjs",
     "taxonomy:prune": "node scripts/taxonomy-maintenance.mjs --prune",
-    "refresh:data": "npm run sync:data && npm run taxonomy:prune && npm run sync:taxonomy && npm run sync:github"
+    "refresh:data": "npm run sync:data && npm run taxonomy:doctor && npm run sync:taxonomy && npm run sync:github"
   },
   "engines": {
     "node": ">=20"

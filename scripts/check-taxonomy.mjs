@@ -67,7 +67,7 @@ if (lowConfidence > (classified.records?.length || 0) * 0.4) warnings.push(`low-
 if (staleOverrides) warnings.push(`${staleOverrides} reviewed overrides no longer exist in the current products dataset`)
 const autoReviewedOther = (classified.records || []).filter((item) => item.primaryCategory === 'other' && item.classificationMethod === 'auto-review').length
 const autoReviewLimit = Math.max(10, Math.ceil((classified.records?.length || 0) * 0.01))
-if (autoReviewedOther) warnings.push(`${autoReviewedOther} products remain in auto-reviewed Other; scheduled publishing continues and rules can be refined later`)
+if (autoReviewedOther) warnings.push(`${autoReviewedOther} products remain in auto-reviewed Other; the gate below checks the allowed count`)
 if (autoReviewedOther > autoReviewLimit) {
   errors.push(`auto-reviewed Other count is unexpectedly high: ${autoReviewedOther} > ${autoReviewLimit}; this may indicate a taxonomy regression`)
 }
