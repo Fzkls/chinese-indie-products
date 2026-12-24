@@ -1,54 +1,72 @@
 {
-  "generatedAt": "2026-11-02T09:30:55.426Z",
+  "generatedAt": "2026-12-24T06:45:36.996Z",
   "products": {
-    "generatedAt": "2026-11-02T09:30:55.424Z",
+    "generatedAt": "2026-12-24T06:45:36.993Z",
     "dataset": "products",
-    "recordCount": 3159,
+    "recordCount": 4650,
     "sourceRepositoryCount": 2,
     "missing": {
       "name": 0,
-      "url": 3,
+      "url": 4,
       "description": 0,
       "sources": 0,
-      "date": 2,
-      "city": 2073,
-      "githubUrl": 600
+      "date": 1,
+      "city": 3304,
+      "githubUrl": 815
     },
     "categoryCounts": {
-      "product": 1697,
-      "game": 159,
-      "developer-tool": 423,
-      "archive": 880
+      "product": 1401,
+      "game": 260,
+      "developer-tool": 604,
+      "archive": 2385
     },
-    "warningCount": 85,
+    "warningCount": 111,
     "warnings": [
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": "README.md",
-        "sourceLine": 5,
+        "sourceLine": 9,
         "rawText": "- [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码"
       },
       {
         "code": "internal-source-document",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": "README.md",
-        "sourceLine": 5,
+        "sourceLine": 9,
         "rawText": "- [程序员版面](./.github/pages/README-Programmer-Edition.md)：使用需要命令行或写代码"
       },
       {
         "code": "internal-source-document",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": "README.md",
-        "sourceLine": 6,
+        "sourceLine": 10,
         "rawText": "- [游戏版面](./.github/pages/README-Game.md)：都是游戏"
       },
       {
         "code": "internal-source-document",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": "README.md",
-        "sourceLine": 7,
-        "rawText": "- [2018 ~ 2025 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册"
+        "sourceLine": 11,
+        "rawText": "- [2018 ~ 2026 年收录的项目](./.github/pages/README-Earlier-Projects.md)：项目太多，从主列表单独分出一册"
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "96710ec43a5383",
+        "duplicateId": "96710ec43a5383",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": "README.md",
+        "sourceLine": 615
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "96710ec43a5383",
+        "duplicateId": "96710ec43a5383",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": "README.md",
+        "sourceLine": 616
       },
       {
         "code": "duplicate-record",
@@ -57,237 +75,30 @@
         "duplicateId": "3a42a96d79dd2a",
         "duplicateRepository": "1c7/chinese-independent-developer",
         "sourceFile": "README.md",
-        "sourceLine": 1167
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "a18296a62c43ec",
-        "duplicateId": "a18296a62c43ec",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 1798
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "bda875212c83af",
-        "duplicateId": "bda875212c83af",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 1799
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "a69ec2ee953560",
-        "duplicateId": "a69ec2ee953560",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 1801
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "c835eac5a096c4",
-        "duplicateId": "c835eac5a096c4",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 2856
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "5eecadca7cd71e",
-        "duplicateId": "5eecadca7cd71e",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 2862
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0b1d49e252cf69",
-        "duplicateId": "0b1d49e252cf69",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 2905
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "b878038372ddfc",
-        "duplicateId": "b878038372ddfc",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3021
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "e09dad39ee9138",
-        "duplicateId": "e09dad39ee9138",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3069
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "6deec8f48b8fe3",
-        "duplicateId": "6deec8f48b8fe3",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3070
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "6b8b76ba05f115",
-        "duplicateId": "6b8b76ba05f115",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3282
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "098a442940b874",
-        "duplicateId": "098a442940b874",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3385
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "39bac173f29f7d",
-        "duplicateId": "39bac173f29f7d",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3475
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "42f9c13e162026",
-        "duplicateId": "42f9c13e162026",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3564
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "15906570dd2b73",
-        "duplicateId": "15906570dd2b73",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3598
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "a39c523ebe03af",
-        "duplicateId": "a39c523ebe03af",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3653
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "58d1daeb4ea8f1",
-        "duplicateId": "58d1daeb4ea8f1",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3818
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "056b26fa59611f",
-        "duplicateId": "056b26fa59611f",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 3908
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0b1d49e252cf69",
-        "duplicateId": "0b1d49e252cf69",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 4133
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "527dd0b8e8e337",
-        "duplicateId": "527dd0b8e8e337",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 4229
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "e0438b7b3e097f",
-        "duplicateId": "e0438b7b3e097f",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 4538
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0e3df603c2ac54",
-        "duplicateId": "0e3df603c2ac54",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 4735
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0dd065a6fa1c17",
-        "duplicateId": "0dd065a6fa1c17",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 4868
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "514a848cc172c0",
-        "duplicateId": "514a848cc172c0",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 5121
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "ec23c00984d759",
-        "duplicateId": "ec23c00984d759",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": "README.md",
-        "sourceLine": 5202
+        "sourceLine": 3511
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Programmer-Edition.md",
-        "sourceLine": 1057,
+        "sourceLine": 1636,
         "rawText": "* :white_check_mark: [Awesome-Iwb](https://github.com/Awesome-Iwb/Awesome-Iwb/)：一体机和电子白板实用软件合集"
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Programmer-Edition.md",
-        "sourceLine": 1202,
+        "sourceLine": 1781,
         "rawText": "* :white_check_mark: [专注私有部署的智能简历解析系统](https://github.com/changwu/cvparser)：基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里。"
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "a5c3f860bb6cd7",
+        "duplicateId": "a5c3f860bb6cd7",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Programmer-Edition.md",
+        "sourceLine": 474
       },
       {
         "code": "duplicate-record",
@@ -296,52 +107,34 @@
         "duplicateId": "3a42a96d79dd2a",
         "duplicateRepository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Programmer-Edition.md",
-        "sourceLine": 344
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "4c1dd22197d27e",
-        "duplicateId": "4c1dd22197d27e",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Programmer-Edition.md",
-        "sourceLine": 680
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "bd3c6e842d3406",
-        "duplicateId": "bd3c6e842d3406",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Programmer-Edition.md",
-        "sourceLine": 872
+        "sourceLine": 923
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Game.md",
-        "sourceLine": 344,
+        "sourceLine": 675,
         "rawText": "* :white_check_mark: [PokePath-TD](https://play-pokepath-td.online/)：PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员。"
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Game.md",
-        "sourceLine": 347,
+        "sourceLine": 678,
         "rawText": "* :white_check_mark: [Riddle School](https://riddle-school.online/)：Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身。"
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Game.md",
-        "sourceLine": 358,
+        "sourceLine": 689,
         "rawText": "* :white_check_mark: [Duck Duck Clicker](https://duckduckclicker.space/)：如果你喜欢轻松的点击游戏，你应该试试Duck Duck Clicker。你只需轻点一只可爱的大鸭子，就可以建立自己的鸭子帝国——超级上瘾，而且有趣得令人惊讶。"
       },
       {
         "code": "missing-developer",
         "repository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Game.md",
-        "sourceLine": 361,
+        "sourceLine": 692,
         "rawText": "* :white_check_mark: [No Means Nothing Calculator](https://nomeansnothing.com)：Stream No Means Nothing 游戏工具网站"
       },
       {
@@ -351,7 +144,445 @@
         "duplicateId": "6b6ede6fd05b25",
         "duplicateRepository": "1c7/chinese-independent-developer",
         "sourceFile": ".github/pages/README-Game.md",
-        "sourceLine": 304
+        "sourceLine": 635
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4755,
+        "rawText": "* :white_check_mark: [找到每个任务的最佳 AI 工具](https://toollist.ai)：找到最好的 AI 工具"
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4775,
+        "rawText": "* :white_check_mark: [AI Anime Generator](https://aianimegen.org)：AI 动漫图片生成器（免费）"
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4999,
+        "rawText": "* :white_check_mark: [m3u8下载器](https://github.com/youwen21/flybird-m3u8downloader)：下载 m3u8 视频、直播、批量检测 IPTV m3u8 有效性，release有安装包。 支持 Windows, macOS 系统。"
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5903,
+        "rawText": "* :white_check_mark: [减肥小助手](https://apps.apple.com/cn/app/id1583776291)：减肥期间的小工具，帮助记录体重和卡路里 - [更多介绍](https://ohee.cn/static/download/index.html)"
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 6450,
+        "rawText": "* :white_check_mark: [名校讲座](http://qiniu.gaotenglife.com/gh_ce3241405e01_860.jpg): 收集发布北京上海等地名校的公开讲座，让更多的人聆听名校的声音 - [更多介绍](https://www.gaotenglife.com/?p=539)"
+      },
+      {
+        "code": "missing-developer",
+        "repository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 6505,
+        "rawText": "* :x: [MPAA 电影分级插件](https://old-panda.com/projects/mpaa-rating-extension-project/)：在豆瓣电影、腾讯视频页面显示该片的 MPAA 分级 - [更多介绍](https://creatorsdaily.com/posts/f3510a80-6c40-494d-9404-a158c283c140)"
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "a18296a62c43ec",
+        "duplicateId": "a18296a62c43ec",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 374
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "bda875212c83af",
+        "duplicateId": "bda875212c83af",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 375
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "4c1dd22197d27e",
+        "duplicateId": "4c1dd22197d27e",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 376
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "a69ec2ee953560",
+        "duplicateId": "a69ec2ee953560",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 377
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "71887fec1fbcc3",
+        "duplicateId": "71887fec1fbcc3",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 772
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "c835eac5a096c4",
+        "duplicateId": "c835eac5a096c4",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1429
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "5eecadca7cd71e",
+        "duplicateId": "5eecadca7cd71e",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1435
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0b1d49e252cf69",
+        "duplicateId": "0b1d49e252cf69",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1478
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "b878038372ddfc",
+        "duplicateId": "b878038372ddfc",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1590
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "e09dad39ee9138",
+        "duplicateId": "e09dad39ee9138",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1638
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "6deec8f48b8fe3",
+        "duplicateId": "6deec8f48b8fe3",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1639
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "bd3c6e842d3406",
+        "duplicateId": "bd3c6e842d3406",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1839
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "6b8b76ba05f115",
+        "duplicateId": "6b8b76ba05f115",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1851
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "098a442940b874",
+        "duplicateId": "098a442940b874",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 1952
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "39bac173f29f7d",
+        "duplicateId": "39bac173f29f7d",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2042
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "42f9c13e162026",
+        "duplicateId": "42f9c13e162026",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2130
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "15906570dd2b73",
+        "duplicateId": "15906570dd2b73",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2164
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "a39c523ebe03af",
+        "duplicateId": "a39c523ebe03af",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2216
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "58d1daeb4ea8f1",
+        "duplicateId": "58d1daeb4ea8f1",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2379
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "056b26fa59611f",
+        "duplicateId": "056b26fa59611f",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2469
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0b1d49e252cf69",
+        "duplicateId": "0b1d49e252cf69",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2694
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "527dd0b8e8e337",
+        "duplicateId": "527dd0b8e8e337",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 2790
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "e0438b7b3e097f",
+        "duplicateId": "e0438b7b3e097f",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3099
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0e3df603c2ac54",
+        "duplicateId": "0e3df603c2ac54",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3294
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0dd065a6fa1c17",
+        "duplicateId": "0dd065a6fa1c17",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3427
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "514a848cc172c0",
+        "duplicateId": "514a848cc172c0",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3680
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "ec23c00984d759",
+        "duplicateId": "ec23c00984d759",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3761
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "bf52f074df05ca",
+        "duplicateId": "bf52f074df05ca",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3813
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "9cf546712bffcd",
+        "duplicateId": "9cf546712bffcd",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3868
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "ad338584f38756",
+        "duplicateId": "ad338584f38756",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 3911
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "f9d452eb72c9c2",
+        "duplicateId": "f9d452eb72c9c2",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4041
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "fc01aa91afdcb4",
+        "duplicateId": "fc01aa91afdcb4",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4057
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "b3cf48957edb25",
+        "duplicateId": "b3cf48957edb25",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4082
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "293448f5f8a55a",
+        "duplicateId": "293448f5f8a55a",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4325
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "c4b73ea2165967",
+        "duplicateId": "c4b73ea2165967",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 4479
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "e32e3e60daeb20",
+        "duplicateId": "e32e3e60daeb20",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5071
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "eec72b77022940",
+        "duplicateId": "eec72b77022940",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5133
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "3ead88121b9d7d",
+        "duplicateId": "3ead88121b9d7d",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5434
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "807f5e5b170f96",
+        "duplicateId": "807f5e5b170f96",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5549
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "f8a11d2f365676",
+        "duplicateId": "f8a11d2f365676",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 5688
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "d2fd57981a0f84",
+        "duplicateId": "d2fd57981a0f84",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 6002
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "af53d7169b26ef",
+        "duplicateId": "af53d7169b26ef",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 6106
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "6971e7f15bf59c",
+        "duplicateId": "6971e7f15bf59c",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 6672
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "976e0258f2706b",
+        "duplicateId": "976e0258f2706b",
+        "duplicateRepository": "1c7/chinese-independent-developer",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "sourceLine": 7463
       },
       {
         "code": "duplicate-record",
@@ -563,6 +794,132 @@
       {
         "code": "duplicate-record",
         "dataset": "products",
+        "keptId": "85bbcd3bdb4c83",
+        "duplicateId": "85bbcd3bdb4c83",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 49
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "78ec9a3521de5c",
+        "duplicateId": "78ec9a3521de5c",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 50
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "7c85a725beeaca",
+        "duplicateId": "7c85a725beeaca",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 51
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "1a6dcf214c42ee",
+        "duplicateId": "1a6dcf214c42ee",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 52
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0288c09efc98ad",
+        "duplicateId": "0288c09efc98ad",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 53
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "74554b2578053c",
+        "duplicateId": "74554b2578053c",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 55
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "1d477360e72e6d",
+        "duplicateId": "1d477360e72e6d",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 56
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0a729fbbe75ddb",
+        "duplicateId": "0a729fbbe75ddb",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 57
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "83fc6b52fe238c",
+        "duplicateId": "83fc6b52fe238c",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 58
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "a736aa79035529",
+        "duplicateId": "a736aa79035529",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 59
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "2ee009da9c97f3",
+        "duplicateId": "2ee009da9c97f3",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 60
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "f98267dce3a2fa",
+        "duplicateId": "f98267dce3a2fa",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 61
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "0c661c92ed379f",
+        "duplicateId": "0c661c92ed379f",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 62
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "246ffe3adda42a",
+        "duplicateId": "246ffe3adda42a",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 63
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
         "keptId": "0a11628d54ed2c",
         "duplicateId": "0a11628d54ed2c",
         "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
@@ -572,11 +929,29 @@
       {
         "code": "duplicate-record",
         "dataset": "products",
+        "keptId": "fa29131fd46de5",
+        "duplicateId": "fa29131fd46de5",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 65
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
         "keptId": "8612c966a6e44f",
         "duplicateId": "8612c966a6e44f",
         "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
         "sourceFile": "README.md",
         "sourceLine": 66
+      },
+      {
+        "code": "duplicate-record",
+        "dataset": "products",
+        "keptId": "c1d83487a8af8f",
+        "duplicateId": "c1d83487a8af8f",
+        "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
+        "sourceFile": "README.md",
+        "sourceLine": 67
       },
       {
         "code": "duplicate-record",
@@ -613,162 +988,9 @@
         "duplicateRepository": "XiaomingX/1000-chinese-independent-developer-plus",
         "sourceFile": "README.md",
         "sourceLine": 71
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "f8a11d2f365676",
-        "duplicateId": "f8a11d2f365676",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 814
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "85bbcd3bdb4c83",
-        "duplicateId": "85bbcd3bdb4c83",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 328
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "246ffe3adda42a",
-        "duplicateId": "246ffe3adda42a",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 319
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "fa29131fd46de5",
-        "duplicateId": "fa29131fd46de5",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 358
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0288c09efc98ad",
-        "duplicateId": "0288c09efc98ad",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 362
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "83fc6b52fe238c",
-        "duplicateId": "83fc6b52fe238c",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 399
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "1d477360e72e6d",
-        "duplicateId": "1d477360e72e6d",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 423
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0a729fbbe75ddb",
-        "duplicateId": "0a729fbbe75ddb",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 444
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "78ec9a3521de5c",
-        "duplicateId": "78ec9a3521de5c",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 453
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "2ee009da9c97f3",
-        "duplicateId": "2ee009da9c97f3",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 486
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "74554b2578053c",
-        "duplicateId": "74554b2578053c",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 508
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "a736aa79035529",
-        "duplicateId": "a736aa79035529",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 620
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "1a6dcf214c42ee",
-        "duplicateId": "1a6dcf214c42ee",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 633
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "7c85a725beeaca",
-        "duplicateId": "7c85a725beeaca",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 650
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "0c661c92ed379f",
-        "duplicateId": "0c661c92ed379f",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 787
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "f98267dce3a2fa",
-        "duplicateId": "f98267dce3a2fa",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 809
-      },
-      {
-        "code": "duplicate-record",
-        "dataset": "products",
-        "keptId": "3ead88121b9d7d",
-        "duplicateId": "3ead88121b9d7d",
-        "duplicateRepository": "1c7/chinese-independent-developer",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "sourceLine": 560
       }
     ],
-    "snapshotMode": "full-upstream-with-preserved-archive",
+    "snapshotMode": "full-upstream",
     "sourceRepositories": [
       "1c7/chinese-independent-developer",
       "XiaomingX/1000-chinese-independent-developer-plus"
@@ -796,33 +1018,32 @@
         "parser": "markdown"
       },
       {
+        "repository": "1c7/chinese-independent-developer",
+        "repositoryUrl": "https://github.com/1c7/chinese-independent-developer",
+        "ref": "master",
+        "sourceFile": ".github/pages/README-Earlier-Projects.md",
+        "parser": "markdown"
+      },
+      {
         "repository": "XiaomingX/1000-chinese-independent-developer-plus",
         "repositoryUrl": "https://github.com/XiaomingX/1000-chinese-independent-developer-plus",
         "ref": "main",
         "sourceFile": "README.md",
         "parser": "project-table"
-      },
-      {
-        "repository": "1c7/chinese-independent-developer",
-        "repositoryUrl": "https://github.com/1c7/chinese-independent-developer",
-        "ref": "master",
-        "sourceFile": ".github/pages/README-Archive.md",
-        "parser": "preserved-json-snapshot"
       }
     ],
-    "dedupeStrategy": "canonical URL, falling back to normalized product name + developer; merge sources only within products",
-    "preservedArchiveRecords": 897,
-    "developerCount": 1890,
-    "cityCount": 84,
+    "dedupeStrategy": "canonical URL with reviewed URL aliases, falling back to normalized product name + developer; merge sources only within products",
+    "developerCount": 2711,
+    "cityCount": 101,
     "statusCounts": {
-      "active": 2746,
-      "developing": 45,
-      "closed": 366,
-      "unknown": 2
+      "active": 4181,
+      "developing": 52,
+      "closed": 416,
+      "unknown": 1
     }
   },
   "tools": {
-    "generatedAt": "2026-11-02T09:30:55.425Z",
+    "generatedAt": "2026-12-24T06:45:36.996Z",
     "dataset": "tools",
     "recordCount": 284,
     "sourceRepositoryCount": 1,
@@ -873,7 +1094,7 @@
         "duplicateId": "3adf62d3d59c6c",
         "duplicateRepository": "yaolifeng0629/Awesome-independent-tools",
         "sourceFile": "README.md",
-        "sourceLine": 211
+        "sourceLine": 226
       },
       {
         "code": "duplicate-record",
@@ -882,7 +1103,7 @@
         "duplicateId": "93b1b383afdc17",
         "duplicateRepository": "yaolifeng0629/Awesome-independent-tools",
         "sourceFile": "README.md",
-        "sourceLine": 270
+        "sourceLine": 285
       },
       {
         "code": "duplicate-record",
@@ -891,7 +1112,7 @@
         "duplicateId": "4a0355db2de0d3",
         "duplicateRepository": "yaolifeng0629/Awesome-independent-tools",
         "sourceFile": "README.md",
-        "sourceLine": 352
+        "sourceLine": 367
       },
       {
         "code": "duplicate-record",
@@ -900,7 +1121,7 @@
         "duplicateId": "862c69cd701efa",
         "duplicateRepository": "yaolifeng0629/Awesome-independent-tools",
         "sourceFile": "README.md",
-        "sourceLine": 454
+        "sourceLine": 469
       }
     ],
     "snapshotMode": "full-upstream",
@@ -942,11 +1163,10 @@
     },
     {
       "repository": "1c7/chinese-independent-developer",
-      "sourceFile": ".github/pages/README-Archive.md",
-      "url": "https://raw.githubusercontent.com/1c7/chinese-independent-developer/master/.github/pages/README-Archive.md",
-      "status": "preserved-snapshot",
-      "required": false,
-      "error": "Fetch failed: 404 https://raw.githubusercontent.com/1c7/chinese-independent-developer/master/.github/pages/README-Archive.md"
+      "sourceFile": ".github/pages/README-Earlier-Projects.md",
+      "url": "https://raw.githubusercontent.com/1c7/chinese-independent-developer/master/.github/pages/README-Earlier-Projects.md",
+      "status": "ok",
+      "required": true
     },
     {
       "repository": "XiaomingX/1000-chinese-independent-developer-plus",
@@ -965,9 +1185,10 @@
   ],
   "safety": {
     "maxDatasetShrinkRatio": 0.15,
+    "lossMetric": "gross previous identity removals / previous count",
     "overrideEnv": "ALLOW_DATASET_SHRINK=1"
   },
-  "crossDatasetOverlapCount": 5,
+  "crossDatasetOverlapCount": 8,
   "crossDatasetOverlaps": [
     {
       "canonicalUrl": "removebg.one/",
@@ -975,6 +1196,20 @@
       "productName": "Remove Bg",
       "toolId": "4b924b4fa6a3df",
       "toolName": "在线 AI 抠图工具"
+    },
+    {
+      "canonicalUrl": "aitdk.com/extension",
+      "productId": "09cc1e758edd83",
+      "productName": "AITDK SEO Extension",
+      "toolId": "f4d1d458caf900",
+      "toolName": "AITDK SEO Extension"
+    },
+    {
+      "canonicalUrl": "favicon.im/",
+      "productId": "33f937f824e947",
+      "productName": "Favicon.im",
+      "toolId": "f090f18b3b212f",
+      "toolName": "Favicon.im"
     },
     {
       "canonicalUrl": "github.com/gingiris/gingiris-opensource",
@@ -996,6 +1231,13 @@
       "productName": "B2B 产品增长指南",
       "toolId": "85167c86a9b264",
       "toolName": "Gingiris B2B SaaS 增长 Playbook"
+    },
+    {
+      "canonicalUrl": "logo.surf/",
+      "productId": "42b59a7bfcfbca",
+      "productName": "Logo.surf",
+      "toolId": "44167153993014",
+      "toolName": "Logo.surf"
     },
     {
       "canonicalUrl": "github.com/nowork-studio/toprank",
