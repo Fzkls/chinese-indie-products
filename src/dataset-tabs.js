@@ -48,8 +48,9 @@ const ui = {
   github: {},
   githubMetadata: {},
   productMetadata: {},
-  weeklyNewNames: new Set(),
+  weeklyNewIds: new Set(),
   weeklyAdded: [],
+  weeklyAddedCount: 0,
   filteredProducts: [],
   pageSize: 36,
   visible: 36,
@@ -162,7 +163,7 @@ function installOverviewShell() {
   metrics.classList.add('ecosystem-metrics')
   metrics.innerHTML = `
     <article class="metric ecosystem-metric"><span>收录产品总数</span><strong id="metric-products">—</strong><small>去重后的独立产品</small></article>
-    <article class="metric ecosystem-metric"><span>本周新收录</span><strong id="overview-metric-weekly-added">—</strong><small>相对上一份成功快照</small></article>
+    <article class="metric ecosystem-metric"><span>本期新收录</span><strong id="overview-metric-weekly-added">—</strong><small>相对上一份成功快照</small></article>
     <article class="metric ecosystem-metric"><span>开发者总数</span><strong id="metric-developers">—</strong><small>按公开名称去重</small></article>
     <article class="metric ecosystem-metric"><span>30 天活跃仓库</span><strong id="overview-metric-active-repos">—</strong><small>公开仓库最近 30 天有更新</small></article>
     <article class="metric ecosystem-metric"><span>来源标记为运行</span><strong id="overview-metric-active-rate">—</strong><small>上游状态，不代表实时可访问率</small></article>`
@@ -196,7 +197,7 @@ function syncOverviewSummary() {
   )
   const values = {
     'metric-products': products.length,
-    'overview-metric-weekly-added': ui.weeklyAdded.length,
+    'overview-metric-weekly-added': ui.weeklyAddedCount,
     'metric-developers': new Set(products.map((item) => item.developerName).filter(Boolean)).size,
     'overview-metric-active-repos': activeRepositories.size
   }
@@ -373,7 +374,7 @@ function insertProjectList() {
 
       <div class="project-presets" aria-label="快捷筛选">
         <span>快捷筛选</span>
-        <button type="button" data-project-preset="weekly">🔥 本周新收录</button>
+        <button type="button" data-project-preset="weekly">🔥 本期新收录</button>
         <button type="button" data-project-preset="open-source">◉ 开源项目</button>
         <button type="button" data-project-preset="active">⚡ 近期活跃</button>
       </div>
@@ -420,7 +421,7 @@ function insertProjectList() {
           </details>
 
           <section class="directory-weekly">
-            <div class="directory-weekly-head"><strong>本周新收录</strong><span id="directory-weekly-count">—</span></div>
+            <div class="directory-weekly-head"><strong>本期新收录</strong><span id="directory-weekly-count">—</span></div>
             <div class="directory-weekly-list" data-weekly-new-sidebar></div>
           </section>
         </aside>
@@ -477,7 +478,7 @@ function semanticFor(record) {
 }
 
 const PRESET_LABELS = {
-  weekly: '本周新收录',
+  weekly: '本期新收录',
   'open-source': '开源项目',
   active: '近期活跃'
 }
@@ -485,7 +486,7 @@ const PRESET_LABELS = {
 function matchesPreset(record, preset) {
   if (!preset) return true
   const semantic = semanticFor(record)
-  if (preset === 'weekly') return ui.weeklyNewNames.has(record.productName)
+  if (preset === 'weekly') return ui.weeklyNewIds.has(record.id)
   if (preset === 'open-source') return (semantic.tags?.characteristics || []).includes('open-source')
   if (preset === 'active') return ['active-30', 'active-90'].includes(projectActivity(record))
   return true
@@ -516,14 +517,14 @@ function renderDirectoryWeekly() {
   const container = $('[data-weekly-new-sidebar]')
   const count = $('#directory-weekly-count')
   const items = ui.weeklyAdded || []
-  if (count) count.textContent = formatNumber(items.length)
+  if (count) count.textContent = formatNumber(ui.weeklyAddedCount)
   if (!container) return
   container.innerHTML = items.length
     ? items.slice(0, 6).map((item) => `<button class="directory-weekly-row" type="button" data-directory-weekly="${escapeHtml(item.name || '')}">
         <strong>${escapeHtml(item.name || '未命名项目')}</strong>
         <span>${escapeHtml(item.developerName || item.description || '新收录项目')}</span>
       </button>`).join('')
-    : '<div class="directory-weekly-empty">本周暂无新收录项目</div>'
+    : '<div class="directory-weekly-empty">本期暂无新收录项目</div>'
   for (const button of container.querySelectorAll('[data-directory-weekly]')) {
     button.addEventListener('click', () => openProjectDirectory({ search: button.dataset.directoryWeekly }))
   }
@@ -941,7 +942,8 @@ async function loadData() {
   ui.github = github.repositories || {}
   ui.githubMetadata = github.metadata || {}
   ui.weeklyAdded = weekly.products?.added || []
-  ui.weeklyNewNames = new Set(ui.weeklyAdded.map((item) => item.name).filter(Boolean))
+  ui.weeklyAddedCount = weekly.products?.addedCount ?? ui.weeklyAdded.length
+  ui.weeklyNewIds = new Set(weekly.products?.addedIds || ui.weeklyAdded.map(item => item.id).filter(Boolean))
   ui.filteredProducts = ui.products
   syncHero()
   syncOverviewSummary()
