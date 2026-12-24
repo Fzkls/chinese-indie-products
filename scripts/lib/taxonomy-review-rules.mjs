@@ -36,7 +36,7 @@ export function autoReviewOther(record, classification) {
     confidence: Math.max(classification.confidence || 0, 0.5),
     classificationMethod: 'auto-review',
     reviewStatus: 'auto-reviewed',
-    reviewReason: '现有规则没有足够证据归入具体主分类；自动保留为 Other，并进入后续规则优化范围，不阻断数据发布。',
+    reviewReason: '现有规则没有足够证据归入具体主分类；自动保留为 Other，并进入后续规则优化范围，是否发布由分类校验门槛决定。',
     reviewPreviousPrimaryCategory: classification.primaryCategory,
     reviewPreviousMethod: classification.classificationMethod,
     signals: ['review:auto-other', ...(classification.signals || [])].slice(0, 10)

@@ -65,6 +65,19 @@ if (!Array.isArray(quality.sourceHealth) || quality.sourceHealth.length === 0) {
 }
 if (weeklyChanges.products?.currentCount !== productsPayload.records.length) errors.push('weekly changes products currentCount mismatch')
 if (weeklyChanges.tools?.currentCount !== toolsPayload.records.length) errors.push('weekly changes tools currentCount mismatch')
+for (const [name, payload] of [['products', productsPayload], ['tools', toolsPayload]]) {
+  const changes = weeklyChanges[name]
+  if (changes?.addedIds) {
+    const ids = new Set(changes.addedIds)
+    const current = new Set(payload.records.map(record => record.id))
+    if (ids.size !== changes.addedCount || ids.size !== changes.addedIds.length ||
+        changes.addedIds.some(id => !current.has(id))) errors.push(name + ': invalid complete added identity list')
+  }
+  const dates = changes?.addedBySourceDate
+  if (dates && dates.onOrBeforeBaseline + dates.afterBaseline + dates.undated !== changes.addedCount) {
+    errors.push(name + ': added source date buckets do not sum to added count')
+  }
+}
 if (!['since-previous-snapshot', 'initial-snapshot'].includes(weeklyChanges.mode)) errors.push('weekly changes mode invalid')
 
 if (errors.length) {

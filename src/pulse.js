@@ -32,14 +32,14 @@ function renderNewProducts(changes) {
     }
   }
 
-  setText('directory-weekly-count', formatNumber(items.length))
+  setText('directory-weekly-count', formatNumber(changes?.products?.addedCount ?? items.length))
   for (const sidebar of document.querySelectorAll('[data-weekly-new-sidebar]')) {
     sidebar.innerHTML = items.length
       ? items.slice(0, 6).map((item) => `<button class="directory-weekly-row" type="button" data-product-name="${escapeHtml(item.name)}">
           <strong>${escapeHtml(item.name)}</strong>
           <span>${escapeHtml(item.developerName || '新收录项目')}</span>
         </button>`).join('')
-      : '<div class="directory-weekly-empty">本周暂无新收录项目</div>'
+      : '<div class="directory-weekly-empty">本期暂无新收录项目</div>'
     for (const button of sidebar.querySelectorAll('[data-product-name]')) {
       button.addEventListener('click', () => navigateToProduct(button.dataset.productName))
     }
@@ -136,6 +136,12 @@ async function initPulse() {
     setText('weekly-baseline', changes.baselineGeneratedAt
       ? '相对 ' + new Date(changes.baselineGeneratedAt).toLocaleString('zh-CN') + ' 的成功快照'
       : '当前为初始快照，后续每周会显示真实变化')
+
+    const sourceDates = productChanges.addedBySourceDate
+    if (sourceDates) {
+      const baseline = document.getElementById('weekly-baseline')
+      if (baseline) baseline.textContent += '；新收录中，' + formatNumber(sourceDates.onOrBeforeBaseline) + ' 个为旧日期补录，' + formatNumber(sourceDates.afterBaseline) + ' 个为基线后来源日期，' + formatNumber(sourceDates.undated) + ' 个日期未知。收录变化不等于产品发布或下架。'
+    }
 
     renderNewProducts(changes)
     renderChangedProducts(changes)
