@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-28T08:04:08.223Z",
+    "generatedAt": "2026-12-28T09:50:20.132Z",
     "cadence": "daily",
     "retention": "permanent",
     "note": "Daily snapshots are retained permanently from the date IndieBase CN starts observing a repository; historical GitHub Star data is not backfilled and missing dates are not interpolated.",
@@ -2917,7 +2917,7 @@
       {
         "date": "2026-12-28",
         "stars": 63007,
-        "forks": 5802,
+        "forks": 5803,
         "pushedAt": "2026-12-28T07:43:26Z",
         "archived": false,
         "activity": "active-30"
@@ -10206,9 +10206,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 48099,
-        "forks": 5735,
-        "pushedAt": "2026-12-28T01:31:03Z",
+        "stars": 48102,
+        "forks": 5736,
+        "pushedAt": "2026-12-28T09:09:52Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -16296,7 +16296,7 @@
       {
         "date": "2026-12-28",
         "stars": 19127,
-        "forks": 1568,
+        "forks": 1569,
         "pushedAt": "2026-12-24T18:47:59Z",
         "archived": false,
         "activity": "active-30"
@@ -17753,9 +17753,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 59516,
-        "forks": 5955,
-        "pushedAt": "2026-12-28T08:02:00Z",
+        "stars": 59520,
+        "forks": 5954,
+        "pushedAt": "2026-12-28T09:49:23Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -18484,7 +18484,7 @@
         "date": "2026-12-28",
         "stars": 586,
         "forks": 42,
-        "pushedAt": "2026-12-26T14:55:19Z",
+        "pushedAt": "2026-12-28T09:04:52Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -19213,7 +19213,7 @@
         "date": "2026-12-28",
         "stars": 406,
         "forks": 79,
-        "pushedAt": "2026-12-28T06:34:19Z",
+        "pushedAt": "2026-12-28T09:24:13Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -23585,9 +23585,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 7814,
+        "stars": 7818,
         "forks": 432,
-        "pushedAt": "2026-12-28T02:21:32Z",
+        "pushedAt": "2026-12-28T09:26:34Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -28961,7 +28961,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 11743,
+        "stars": 11742,
         "forks": 712,
         "pushedAt": "2026-12-28T06:29:19Z",
         "archived": false,
@@ -32606,7 +32606,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 8768,
+        "stars": 8767,
         "forks": 1034,
         "pushedAt": "2026-07-30T07:38:48Z",
         "archived": false,
@@ -38438,7 +38438,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 12893,
+        "stars": 12892,
         "forks": 478,
         "pushedAt": "2025-10-25T05:17:21Z",
         "archived": false,
@@ -44999,7 +44999,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 5650,
+        "stars": 5651,
         "forks": 242,
         "pushedAt": "2026-12-23T23:13:23Z",
         "archived": false,
@@ -58121,9 +58121,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 464,
+        "stars": 466,
         "forks": 28,
-        "pushedAt": "2026-12-28T08:03:14Z",
+        "pushedAt": "2026-12-28T09:00:53Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -66358,7 +66358,7 @@
       {
         "date": "2026-12-28",
         "stars": 1920,
-        "forks": 251,
+        "forks": 252,
         "pushedAt": "2026-12-01T08:27:12Z",
         "archived": false,
         "activity": "active-30"
@@ -69273,9 +69273,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 3746,
+        "stars": 3775,
         "forks": 445,
-        "pushedAt": "2026-12-28T08:02:04Z",
+        "pushedAt": "2026-12-28T09:29:08Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -71390,7 +71390,7 @@
         "date": "2026-12-28",
         "stars": 45,
         "forks": 5,
-        "pushedAt": "2026-12-27T18:21:41Z",
+        "pushedAt": "2026-12-28T09:13:18Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -73575,7 +73575,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 67015,
+        "stars": 67016,
         "forks": 10164,
         "pushedAt": "2026-12-25T20:38:11Z",
         "archived": false,
@@ -75762,7 +75762,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 834,
+        "stars": 835,
         "forks": 67,
         "pushedAt": "2025-10-13T15:20:17Z",
         "archived": false,
@@ -78678,7 +78678,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 5159,
+        "stars": 5160,
         "forks": 347,
         "pushedAt": "2026-12-28T07:54:57Z",
         "archived": false,
@@ -91071,7 +91071,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 4570,
+        "stars": 4571,
         "forks": 677,
         "pushedAt": "2026-03-13T02:45:42Z",
         "archived": false,
@@ -96176,9 +96176,9 @@
         "date": "2026-12-28",
         "stars": 89,
         "forks": 16,
-        "pushedAt": "2026-11-24T09:07:40Z",
+        "pushedAt": "2026-12-28T09:37:15Z",
         "archived": false,
-        "activity": "active-90"
+        "activity": "active-30"
       }
     ],
     "hoochanlon/free-ntfs-for-mac": [
@@ -99820,7 +99820,7 @@
       {
         "date": "2026-12-28",
         "stars": 4276,
-        "forks": 4311,
+        "forks": 4314,
         "pushedAt": "2026-12-25T08:14:13Z",
         "archived": false,
         "activity": "active-30"
@@ -102735,7 +102735,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 130,
+        "stars": 131,
         "forks": 8,
         "pushedAt": "2026-12-28T06:32:00Z",
         "archived": false,
@@ -111485,7 +111485,7 @@
         "date": "2026-12-28",
         "stars": 6167,
         "forks": 426,
-        "pushedAt": "2026-12-28T07:30:18Z",
+        "pushedAt": "2026-12-28T09:30:59Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -115562,7 +115562,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1531,
+        "stars": 1532,
         "forks": 63,
         "pushedAt": "2026-12-22T19:30:35Z",
         "archived": false,
@@ -120882,8 +120882,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 8954,
-        "forks": 986,
+        "stars": 8953,
+        "forks": 987,
         "pushedAt": "2025-08-29T01:53:41Z",
         "archived": true,
         "activity": "archived"
@@ -121611,7 +121611,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 20243,
+        "stars": 20244,
         "forks": 2567,
         "pushedAt": "2026-12-28T07:01:20Z",
         "archived": false,
@@ -144443,7 +144443,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 54857,
+        "stars": 54858,
         "forks": 6159,
         "pushedAt": "2024-08-29T17:58:11Z",
         "archived": false,
@@ -145901,9 +145901,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 47738,
-        "forks": 3049,
-        "pushedAt": "2026-12-28T01:21:53Z",
+        "stars": 47741,
+        "forks": 3050,
+        "pushedAt": "2026-12-28T09:02:16Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -155555,7 +155555,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 4573,
+        "stars": 4574,
         "forks": 434,
         "pushedAt": "2026-11-23T06:07:28Z",
         "archived": false,
@@ -166491,8 +166491,8 @@
       {
         "date": "2026-12-28",
         "stars": 7105,
-        "forks": 9107,
-        "pushedAt": "2026-12-28T04:22:47Z",
+        "forks": 9108,
+        "pushedAt": "2026-12-28T09:11:57Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -167221,7 +167221,7 @@
         "date": "2026-12-28",
         "stars": 219,
         "forks": 144,
-        "pushedAt": "2026-12-28T04:22:56Z",
+        "pushedAt": "2026-12-28T09:12:09Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -167950,7 +167950,7 @@
         "date": "2026-12-28",
         "stars": 259,
         "forks": 23,
-        "pushedAt": "2026-12-28T06:18:06Z",
+        "pushedAt": "2026-12-28T09:02:13Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -175238,7 +175238,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 52649,
+        "stars": 52648,
         "forks": 5335,
         "pushedAt": "2026-12-28T01:13:47Z",
         "archived": false,
@@ -181072,7 +181072,7 @@
         "date": "2026-12-28",
         "stars": 82068,
         "forks": 6801,
-        "pushedAt": "2026-12-28T07:56:11Z",
+        "pushedAt": "2026-12-28T08:28:33Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -193464,8 +193464,8 @@
       {
         "date": "2026-12-28",
         "stars": 63852,
-        "forks": 4610,
-        "pushedAt": "2026-12-27T15:04:07Z",
+        "forks": 4611,
+        "pushedAt": "2026-12-28T09:25:42Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -194176,9 +194176,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 2381,
+        "stars": 2382,
         "forks": 511,
-        "pushedAt": "2026-12-28T08:02:12Z",
+        "pushedAt": "2026-12-28T08:24:44Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -202412,8 +202412,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 11460,
-        "forks": 3484,
+        "stars": 11461,
+        "forks": 3483,
         "pushedAt": "2026-09-18T04:59:48Z",
         "archived": false,
         "activity": "active-year"
@@ -203141,7 +203141,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1314,
+        "stars": 1315,
         "forks": 43,
         "pushedAt": "2025-03-01T12:36:35Z",
         "archived": false,
@@ -203870,7 +203870,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 4306,
+        "stars": 4305,
         "forks": 449,
         "pushedAt": "2026-12-28T06:58:36Z",
         "archived": false,
@@ -208244,9 +208244,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 27560,
-        "forks": 2598,
-        "pushedAt": "2026-12-28T07:36:03Z",
+        "stars": 27582,
+        "forks": 2597,
+        "pushedAt": "2026-12-28T09:34:54Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -212411,7 +212411,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 19284,
+        "stars": 19285,
         "forks": 2738,
         "pushedAt": "2026-04-20T12:01:38Z",
         "archived": false,
@@ -222617,9 +222617,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 3069,
+        "stars": 3071,
         "forks": 199,
-        "pushedAt": "2026-12-28T07:54:29Z",
+        "pushedAt": "2026-12-28T09:31:01Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -225533,7 +225533,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1228,
+        "stars": 1229,
         "forks": 186,
         "pushedAt": "2026-12-28T06:39:22Z",
         "archived": false,
@@ -240883,9 +240883,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 116518,
-        "forks": 14825,
-        "pushedAt": "2026-12-28T07:56:50Z",
+        "stars": 116529,
+        "forks": 14826,
+        "pushedAt": "2026-12-28T09:33:56Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -243800,8 +243800,8 @@
       {
         "date": "2026-12-28",
         "stars": 11965,
-        "forks": 14536,
-        "pushedAt": "2026-12-28T08:03:11Z",
+        "forks": 14535,
+        "pushedAt": "2026-12-28T08:56:44Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -250360,7 +250360,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 14277,
+        "stars": 14278,
         "forks": 2419,
         "pushedAt": "2024-06-09T03:27:58Z",
         "archived": false,
@@ -251089,7 +251089,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1468,
+        "stars": 1469,
         "forks": 65,
         "pushedAt": "2026-12-06T01:09:37Z",
         "archived": false,
@@ -253277,7 +253277,7 @@
       {
         "date": "2026-12-28",
         "stars": 64827,
-        "forks": 13197,
+        "forks": 13198,
         "pushedAt": "2026-12-28T02:11:31Z",
         "archived": false,
         "activity": "active-30"
@@ -254005,9 +254005,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 36742,
-        "forks": 6757,
-        "pushedAt": "2026-12-28T07:48:09Z",
+        "stars": 36743,
+        "forks": 6758,
+        "pushedAt": "2026-12-28T08:21:57Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -255463,8 +255463,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 41096,
-        "forks": 8941,
+        "stars": 41100,
+        "forks": 8942,
         "pushedAt": "2026-12-24T03:44:09Z",
         "archived": false,
         "activity": "active-30"
@@ -256192,8 +256192,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 55102,
-        "forks": 2949,
+        "stars": 55113,
+        "forks": 2951,
         "pushedAt": "2026-12-28T03:20:20Z",
         "archived": false,
         "activity": "active-30"
@@ -257650,7 +257650,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 46869,
+        "stars": 46871,
         "forks": 8723,
         "pushedAt": "2026-11-16T03:22:28Z",
         "archived": false,
@@ -258379,7 +258379,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 5342,
+        "stars": 5341,
         "forks": 620,
         "pushedAt": "2026-12-16T17:38:29Z",
         "archived": false,
@@ -260568,7 +260568,7 @@
         "date": "2026-12-28",
         "stars": 4033,
         "forks": 311,
-        "pushedAt": "2026-12-28T07:37:25Z",
+        "pushedAt": "2026-12-28T09:43:36Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -263482,7 +263482,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 301,
+        "stars": 302,
         "forks": 37,
         "pushedAt": "2026-09-19T09:00:46Z",
         "archived": false,
@@ -264211,7 +264211,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 23107,
+        "stars": 23108,
         "forks": 2091,
         "pushedAt": "2026-11-05T06:10:43Z",
         "archived": false,
@@ -264540,9 +264540,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 14742,
+        "stars": 14743,
         "forks": 1336,
-        "pushedAt": "2026-12-26T20:31:03Z",
+        "pushedAt": "2026-12-28T09:43:32Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -265998,7 +265998,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 16661,
+        "stars": 16662,
         "forks": 2005,
         "pushedAt": "2026-12-26T19:06:58Z",
         "archived": false,
@@ -274034,7 +274034,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 528,
+        "stars": 529,
         "forks": 97,
         "pushedAt": "2026-08-27T06:33:46Z",
         "archived": false,
@@ -282232,7 +282232,7 @@
         "date": "2026-12-28",
         "stars": 357,
         "forks": 108,
-        "pushedAt": "2026-12-28T06:03:50Z",
+        "pushedAt": "2026-12-28T09:01:08Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -289737,7 +289737,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 6560,
+        "stars": 6562,
         "forks": 891,
         "pushedAt": "2026-12-25T08:24:35Z",
         "archived": false,
@@ -291195,9 +291195,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1492,
+        "stars": 1493,
         "forks": 240,
-        "pushedAt": "2026-12-28T07:56:36Z",
+        "pushedAt": "2026-12-28T08:54:29Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -297758,7 +297758,7 @@
         "date": "2026-12-28",
         "stars": 207,
         "forks": 40,
-        "pushedAt": "2026-12-28T06:29:34Z",
+        "pushedAt": "2026-12-28T09:48:52Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -301220,7 +301220,7 @@
         "date": "2026-12-28",
         "stars": 987,
         "forks": 131,
-        "pushedAt": "2026-12-28T05:11:03Z",
+        "pushedAt": "2026-12-28T09:08:29Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -323608,7 +323608,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 920,
+        "stars": 921,
         "forks": 191,
         "pushedAt": "2026-12-28T05:50:38Z",
         "archived": false,
@@ -331462,7 +331462,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 32,
+        "stars": 33,
         "forks": 2,
         "pushedAt": "2026-11-04T13:45:55Z",
         "archived": false,
@@ -332926,7 +332926,7 @@
         "date": "2026-12-28",
         "stars": 184,
         "forks": 19,
-        "pushedAt": "2026-12-28T07:51:48Z",
+        "pushedAt": "2026-12-28T09:39:55Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -365994,7 +365994,7 @@
         "date": "2026-12-28",
         "stars": 78,
         "forks": 8,
-        "pushedAt": "2026-12-27T11:34:44Z",
+        "pushedAt": "2026-12-28T09:15:23Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -377070,7 +377070,7 @@
         "date": "2026-12-28",
         "stars": 4,
         "forks": 0,
-        "pushedAt": "2026-12-28T07:47:17Z",
+        "pushedAt": "2026-12-28T08:55:25Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -377614,7 +377614,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1723,
+        "stars": 1724,
         "forks": 135,
         "pushedAt": "2026-12-27T20:33:48Z",
         "archived": false,
@@ -378078,7 +378078,7 @@
         "date": "2026-12-28",
         "stars": 4,
         "forks": 4,
-        "pushedAt": "2026-12-28T06:37:01Z",
+        "pushedAt": "2026-12-28T08:28:32Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -378960,7 +378960,7 @@
         "date": "2026-12-28",
         "stars": 8,
         "forks": 0,
-        "pushedAt": "2026-12-27T15:29:31Z",
+        "pushedAt": "2026-12-28T09:31:43Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -379001,7 +379001,7 @@
       {
         "date": "2026-12-28",
         "stars": 49,
-        "forks": 4,
+        "forks": 5,
         "pushedAt": "2026-12-24T16:56:03Z",
         "archived": false,
         "activity": "active-30"
@@ -379168,7 +379168,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 37,
+        "stars": 39,
         "forks": 2,
         "pushedAt": "2026-12-28T02:24:40Z",
         "archived": false,
@@ -379252,7 +379252,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 831,
+        "stars": 832,
         "forks": 69,
         "pushedAt": "2026-12-04T08:29:01Z",
         "archived": false,
@@ -379378,7 +379378,7 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 194,
+        "stars": 193,
         "forks": 12,
         "pushedAt": "2026-12-22T11:34:16Z",
         "archived": false,
@@ -379464,7 +379464,7 @@
         "date": "2026-12-28",
         "stars": 244,
         "forks": 19,
-        "pushedAt": "2026-12-28T07:18:18Z",
+        "pushedAt": "2026-12-28T08:33:01Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -380512,8 +380512,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 79274,
-        "forks": 2932,
+        "stars": 79283,
+        "forks": 2933,
         "pushedAt": "2026-12-28T02:05:37Z",
         "archived": false,
         "activity": "active-30"
@@ -380554,8 +380554,8 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 263,
-        "forks": 25,
+        "stars": 279,
+        "forks": 27,
         "pushedAt": "2026-12-28T06:55:01Z",
         "archived": false,
         "activity": "active-30"
@@ -381262,7 +381262,7 @@
         "date": "2026-12-28",
         "stars": 108,
         "forks": 3,
-        "pushedAt": "2026-12-28T06:56:31Z",
+        "pushedAt": "2026-12-28T09:27:53Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -381302,9 +381302,9 @@
       },
       {
         "date": "2026-12-28",
-        "stars": 1449,
-        "forks": 260,
-        "pushedAt": "2026-12-28T07:57:41Z",
+        "stars": 1499,
+        "forks": 265,
+        "pushedAt": "2026-12-28T09:43:40Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -381640,7 +381640,7 @@
         "date": "2026-12-28",
         "stars": 18,
         "forks": 1,
-        "pushedAt": "2026-12-28T06:31:31Z",
+        "pushedAt": "2026-12-28T08:45:51Z",
         "archived": false,
         "activity": "active-30"
       }
@@ -381809,6 +381809,296 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-11-29T18:14:07Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "51909058-cpu/ai-state-dock": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-28T06:28:36Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "arphyiii-hub/qitu-sku": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-28T06:18:35Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "athrunchen/ainestra-multimodal-mcp": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 1,
+        "pushedAt": "2026-12-28T05:03:29Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "athrunchen/mcp-tool-token-budget": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 1,
+        "pushedAt": "2026-12-26T01:37:16Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "athrunchen/prompt-cache-radar": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 1,
+        "pushedAt": "2026-12-26T00:36:54Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "bearea/glean": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-28T05:39:16Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "evilpeach1/blind-fate": [
+      {
+        "date": "2026-12-28",
+        "stars": 8,
+        "forks": 1,
+        "pushedAt": "2026-12-28T03:47:28Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "ffinly/emby-companion": [
+      {
+        "date": "2026-12-28",
+        "stars": 79,
+        "forks": 2,
+        "pushedAt": "2026-12-26T13:34:14Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "haryai-com/comfyui-haryai": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 1,
+        "pushedAt": "2026-12-24T05:21:16Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "hgcsama-ctrl/splitclip": [
+      {
+        "date": "2026-12-28",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-12-27T04:14:37Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "jason-namehard/taskbaton": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-28T06:42:08Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "joinwell52-ai/weixin-bridge": [
+      {
+        "date": "2026-12-28",
+        "stars": 12,
+        "forks": 0,
+        "pushedAt": "2026-12-28T09:29:21Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "kkm6744/rowvista": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-27T11:53:03Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "lexianlix/bilikino": [
+      {
+        "date": "2026-12-28",
+        "stars": 5,
+        "forks": 0,
+        "pushedAt": "2026-12-26T05:04:58Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "lhjyxy/gitapps": [
+      {
+        "date": "2026-12-28",
+        "stars": 100,
+        "forks": 0,
+        "pushedAt": "2026-12-28T08:31:49Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "maffiay/backupgrid": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-27T11:57:14Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "maffiay/chronoledger-vscode": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-26T21:32:33Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "maffiay/metricguard": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-27T11:57:18Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "ppppww/greenlight-relay-check": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-27T05:34:24Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "rei82101105/panorasearch-extension": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-23T15:15:59Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "stillcuriouscat/votype": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-28T02:21:19Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "vika2603/magpie-insights": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 1,
+        "pushedAt": "2026-12-27T03:37:25Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "wlgljh/route-canvas": [
+      {
+        "date": "2026-12-28",
+        "stars": 1,
+        "forks": 0,
+        "pushedAt": "2026-12-28T09:20:06Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "xpanagix/harness-bot": [
+      {
+        "date": "2026-12-28",
+        "stars": 2,
+        "forks": 0,
+        "pushedAt": "2026-12-28T03:56:15Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "yinvoke/airpords": [
+      {
+        "date": "2026-12-28",
+        "stars": 33,
+        "forks": 2,
+        "pushedAt": "2026-12-23T04:36:33Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "yinvoke/foxlet-translate": [
+      {
+        "date": "2026-12-28",
+        "stars": 14,
+        "forks": 0,
+        "pushedAt": "2026-12-03T05:01:11Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "ymh3077158041-bot/shop-order-check": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-27T02:21:27Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "zevin17/insight-skill": [
+      {
+        "date": "2026-12-28",
+        "stars": 6,
+        "forks": 0,
+        "pushedAt": "2026-12-17T14:11:13Z",
+        "archived": false,
+        "activity": "active-30"
+      }
+    ],
+    "zhengfeng7777777/xinsheng-tools-demos": [
+      {
+        "date": "2026-12-28",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-26T11:51:18Z",
         "archived": false,
         "activity": "active-30"
       }
