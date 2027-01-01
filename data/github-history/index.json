@@ -1,12 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-31T07:55:58.051Z",
+    "generatedAt": "2027-01-01T08:12:03.641Z",
     "cadence": "daily",
     "retention": "permanent",
     "sharding": "year",
     "note": "GitHub snapshots are retained permanently in yearly shards; missing dates are not interpolated."
   },
   "years": [
-    2026
+    2026,
+    2027
   ]
 }
